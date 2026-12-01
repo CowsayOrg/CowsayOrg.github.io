@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Wed, 25 Nov 2026 19:18:38 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:50:58 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,74 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#56 🔫 An Epic outcome</title>
+            <link>https://cowsay.show/2021/10/01/_56-an-epic-outcome.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_56-an-epic-outcome"/>
+            <comments>https://cowsay.show/2021/10/01/_56-an-epic-outcome.html#disqus_thread</comments>
+            <pubDate>Fri, 01 Oct 2021 00:00:00 -0700</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2021/10/01/_56-an-epic-outcome.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://www.axios.com/facebook-ray-ban-wayfarer-stories-5f113bfa-797f-4e2d-b99c-7d65a8726607.html">Facebook Rayban</a></li>
+  <li><a href="https://www.msn.com/en-us/news/us/facebook-sorry-for-primates-label-on-video-of-black-men/ar-AAO6tmX">Rasizm sau inginerie? Confuz de categorizare la Facebook</a></li>
+  <li><a href="https://twitter.com/stevewoz/status/1437234689786347523?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1437234689786347523%7Ctwgr%5E%7Ctwcon%5Es1_&amp;ref_url=https%3A%2F%2Fd-3329917072794159452.ampproject.net%2F2109032350000%2Fframe.html">Wozniac va face cerul mai curat</a></li>
+  <li><a href="https://www.postgresql.org/about/news/trademark-actions-against-the-postgresql-community-2302/">PosgreSQL mai nu și-au pierdut marca comercială</a></li>
+  <li><a href="https://www.bnl.gov/newsroom/news.php?a=119023">Minutul de știință de la Vlad</a></li>
+  <li><a href="https://www.epicgames.com/store/en-US/p/kid-a-mnesia-exhibition">Radiohead face expoziție în Fortnite</a></li>
+  <li><a href="https://www.theverge.com/2021/9/10/22662320/epic-apple-ruling-injunction-judge-court-app-store">Epic aproape a câșticat contra Apple</a></li>
+  <li><a href="https://www.inputmag.com/tech/apple-blocked-the-flicktype-watch-keyboard-then-announced-a-clone-of-it">Apple tot continuă să fure tehnologii de la dezvoltători fără ai plăti</a></li>
+</ul>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://www.axios.com/facebook-ray-ban-wayfarer-stories-5f113bfa-797f-4e2d-b99c-7d65a8726607.html">Facebook Rayban</a></li>
+  <li><a href="https://www.msn.com/en-us/news/us/facebook-sorry-for-primates-label-on-video-of-black-men/ar-AAO6tmX">Rasizm sau inginerie? Confuz de categorizare la Facebook</a></li>
+  <li><a href="https://twitter.com/stevewoz/status/1437234689786347523?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1437234689786347523%7Ctwgr%5E%7Ctwcon%5Es1_&amp;ref_url=https%3A%2F%2Fd-3329917072794159452.ampproject.net%2F2109032350000%2Fframe.html">Wozniac va face cerul mai curat</a></li>
+  <li><a href="https://www.postgresql.org/about/news/trademark-actions-against-the-postgresql-community-2302/">PosgreSQL mai nu și-au pierdut marca comercială</a></li>
+  <li><a href="https://www.bnl.gov/newsroom/news.php?a=119023">Minutul de știință de la Vlad</a></li>
+  <li><a href="https://www.epicgames.com/store/en-US/p/kid-a-mnesia-exhibition">Radiohead face expoziție în Fortnite</a></li>
+  <li><a href="https://www.theverge.com/2021/9/10/22662320/epic-apple-ruling-injunction-judge-court-app-store">Epic aproape a câșticat contra Apple</a></li>
+  <li><a href="https://www.inputmag.com/tech/apple-blocked-the-flicktype-watch-keyboard-then-announced-a-clone-of-it">Apple tot continuă să fure tehnologii de la dezvoltători fără ai plăti</a></li>
+</ul>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow56.mp3" 
+                         length="60532045" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>0:56:23</itunes:duration>
+            <itunes:image href="https://cowsay.show/img/covers/default.png" />
+              <image>
+                <title></title>
+                <url>https://cowsay.show/img/covers/default.png</url>
+                <link>https://cowsay.show</link>
+              </image></item><item>
             <title>#55 Korea ⚔️ Google</title>
             <link>https://cowsay.show/2021/10/01/_55-korea-vs-google.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_55-korea-vs-google"/>
@@ -1303,69 +1371,5 @@ It is only necessary for hosting remotely.
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:duration>01:02:29</itunes:duration>
-            </item><item>
-            <title>#36 Invalidate my 🍪 </title>
-            <link>https://cowsay.show/2021/02/11/_36-invalidate-my-_.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_36-invalidate-my-_"/>
-            <comments>https://cowsay.show/2021/02/11/_36-invalidate-my-_.html#disqus_thread</comments>
-            <pubDate>Thu, 11 Feb 2021 00:00:00 -0800</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2021/02/11/_36-invalidate-my-_.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://techcrunch.com/2021/02/08/tesla-buys-1-5b-in-bitcoin-may-accept-the-cryptocurrency-as-payment-in-the-future/">Tesla posbibilcumpără 1.5B în Bitcoin</a></li>
-  <li><a href="https://twitter.com/CDPROJEKTRED/status/1359048125403590660?s=20">Sursele la Cyberpunk2077 furate de hacker-i ruși :P</a></li>
-  <li><a href="https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610">Dependency hacking la Apple, Google, Microsoft, Amazon și alții</a></li>
-  <li><a href="https://9to5mac.com/2021/02/09/apple-car-manufacturer/">Apple mai caută cu cine să lucreze dar nu cu KIA</a></li>
-  <li><a href="https://infocus.github.com/?utm_source=github.com&amp;utm_medium=referral&amp;utm_campaign=infocus_banner_dashboard">Github Universe</a></li>
-  <li><a href="https://twitter.com/Demilogic/status/1358661842147692549">RIP Terraria, not only on Stadia</a></li>
-  <li><a href="https://twitter.com/techmeme/status/1359566258883096586?s=12">Facebook copie Clubhouse?</a></li>
-  <li><a href="https://github.com/jonasstrehle/supercookie">Ați șters istoricul la browser? Dar fav icon?</a></li>
-  <li><a href="https://phabricator.wikimedia.org/T273741">Imaginea misterioasă de albăstrele</a></li>
-</ul>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://techcrunch.com/2021/02/08/tesla-buys-1-5b-in-bitcoin-may-accept-the-cryptocurrency-as-payment-in-the-future/">Tesla posbibilcumpără 1.5B în Bitcoin</a></li>
-  <li><a href="https://twitter.com/CDPROJEKTRED/status/1359048125403590660?s=20">Sursele la Cyberpunk2077 furate de hacker-i ruși :P</a></li>
-  <li><a href="https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610">Dependency hacking la Apple, Google, Microsoft, Amazon și alții</a></li>
-  <li><a href="https://9to5mac.com/2021/02/09/apple-car-manufacturer/">Apple mai caută cu cine să lucreze dar nu cu KIA</a></li>
-  <li><a href="https://infocus.github.com/?utm_source=github.com&amp;utm_medium=referral&amp;utm_campaign=infocus_banner_dashboard">Github Universe</a></li>
-  <li><a href="https://twitter.com/Demilogic/status/1358661842147692549">RIP Terraria, not only on Stadia</a></li>
-  <li><a href="https://twitter.com/techmeme/status/1359566258883096586?s=12">Facebook copie Clubhouse?</a></li>
-  <li><a href="https://github.com/jonasstrehle/supercookie">Ați șters istoricul la browser? Dar fav icon?</a></li>
-  <li><a href="https://phabricator.wikimedia.org/T273741">Imaginea misterioasă de albăstrele</a></li>
-</ul>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow36.mp3" 
-                         length="65086525" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>yes</itunes:explicit>
-            <itunes:duration>01:06:14</itunes:duration>
-            <itunes:image href="https://cowsay.show/img/covers/default.png" />
-              <image>
-                <title></title>
-                <url>https://cowsay.show/img/covers/default.png</url>
-                <link>https://cowsay.show</link>
-              </image></item></channel>
+            </item></channel>
 </rss>

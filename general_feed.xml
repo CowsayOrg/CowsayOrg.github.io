@@ -4,13 +4,63 @@
   <title>Cowsay Show</title>
   <link href="https://cowsay.show/general_feed.xml" rel="self"/>
   <link href="https://cowsay.show"/>
-  <updated>2026-11-25T19:18:38-07:00</updated>
+  <updated>2026-12-01T12:50:58-07:00</updated>
   <id>https://cowsay.show/</id>
   <author>
     <name>Cowsay Crew ©</name>
     <email>vlad.drahnea@gmail.com</email>
   </author>
 
+  
+    <entry>
+      <title>Live 175: Anthropic broke encryption?, OpenAI strikes back, Claude Saboteur</title>
+      <link href="https://cowsay.show/2026/12/01/175.html"/>
+      <updated>2026-12-01T00:00:00-07:00</updated>
+      <id>https://cowsay.show/2026/12/01/175</id>
+      <content type="html">&lt;script&gt;
+  window.playerConfiguration = {&quot;options&quot;:{&quot;theme&quot;:&quot;default&quot;,&quot;startPanel&quot;:&quot;ChapterMarks&quot;},&quot;extensions&quot;:{&quot;ChapterMarks&quot;:{},&quot;EpisodeInfo&quot;:{},&quot;Playlist&quot;:{}},&quot;title&quot;:null,&quot;episode&quot;:{&quot;media&quot;:{&quot;mp3&quot;:&quot;https://episodes.cowsay.show/cow175.mp3&quot;},&quot;coverUrl&quot;:&quot;https://cowsay.show/img/logo-360x360.png&quot;,&quot;title&quot;:&quot;Live 175: Anthropic broke encryption?, OpenAI strikes back, Claude Saboteur&quot;,&quot;subtitle&quot;:&quot;&quot;,&quot;url&quot;:&quot;https://cowsay.show/2026/12/01/175.html&quot;,&quot;description&quot;:null,&quot;chaptermarks&quot;:[{&quot;start&quot;:&quot;00:00:00.000 &quot;,&quot;title&quot;:&quot;Intro&quot;},{&quot;start&quot;:&quot;00:02:09.158 &quot;,&quot;title&quot;:&quot;Pervert glasses, cuvântul anului Macquarie&quot;},{&quot;start&quot;:&quot;00:08:47.970 &quot;,&quot;title&quot;:&quot;Claude acuzat că sabotează cercetarea AI&quot;},{&quot;start&quot;:&quot;00:22:18.930 &quot;,&quot;title&quot;:&quot;Anthropic și criptografia post-cuantică: mult fum&quot;},{&quot;start&quot;:&quot;00:33:31.622 &quot;,&quot;title&quot;:&quot;Gemini blochează conturi Google întregi&quot;},{&quot;start&quot;:&quot;00:43:20.000 &quot;,&quot;title&quot;:&quot;Agenții AI cumpără oferte false&quot;},{&quot;start&quot;:&quot;00:52:36.562 &quot;,&quot;title&quot;:&quot;Jensen Huang și audierile din Congres&quot;},{&quot;start&quot;:&quot;00:58:19.000 &quot;,&quot;title&quot;:&quot;Outro&quot;}]}}
+&lt;/script&gt;
+
+&lt;script class=&quot;podigee-podcast-player&quot; data-configuration=&quot;playerConfiguration&quot; src=&quot;https://cowsay.show/podigee-player/javascripts/podigee-podcast-player.js&quot;&gt;
+&lt;/script&gt;
+
+&lt;p&gt;Urmăriți episodul pe &lt;a href=&quot;https://www.youtube.com/watch?v=BM5PT7cygDs&quot;&gt;YouTube&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-&quot;&gt;Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.&lt;/h3&gt;
+
+&lt;p&gt;Ne găsiți pe &lt;a href=&quot;https://discord.gg/UaNer3K&quot;&gt;Discord&lt;/a&gt;, &lt;a href=&quot;https://www.facebook.com/cowsayshow&quot;&gt;Facebook&lt;/a&gt;, &lt;a href=&quot;https://youtube.com/@cowsay&quot;&gt;Youtube&lt;/a&gt;.&lt;br /&gt;
+Abonați-vă la &lt;a href=&quot;https://calendar.google.com/calendar/u/0cid=YTQ1NnUyNjRjNmlyMzFqcXIzZTQ2bHBrN2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&quot;&gt;calendar&lt;/a&gt; să nu ratați live-urile.&lt;br /&gt;
+De asemenea apreciem susținerea voastră pe &lt;a href=&quot;https://www.patreon.com/cowsay&quot;&gt;Patreon&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;temele-săptămânii&quot;&gt;Temele săptămânii&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.macquariedictionary.com.au/macquarie-dictionary-word-of-the-year-for-2026/&quot;&gt;Pervert glasses, cuvântul anului Macquarie&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Claude acuzat că sabotează cercetarea AI (&lt;a href=&quot;https://news.cowsay.show/story/117.html&quot;&gt;link1&lt;/a&gt;, &lt;a href=&quot;http://Keeper.AI&quot;&gt;link2&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;Anthropic și criptografia post-cuantică: mult fum (&lt;a href=&quot;https://news.cowsay.show/story/420.html&quot;&gt;link1&lt;/a&gt;, &lt;a href=&quot;https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/&quot;&gt;link2&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://news.cowsay.show/story/484.html&quot;&gt;Gemini blochează conturi Google întregi&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://nohacks.co/research/christmas&quot;&gt;Agenții AI cumpără oferte false&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://news.cowsay.show/story/578.html&quot;&gt;Jensen Huang și audierile din Congres&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;temele-ascultătorilor&quot;&gt;Temele ascultătorilor&lt;/h3&gt;
+&lt;p&gt;Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - &lt;a href=&quot;https://discord.gg/GAYUppJUVX&quot;&gt;https://discord.gg/GAYUppJUVX&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;stand-with-ukraine-&quot;&gt;Stand with Ukraine 🇺🇦&lt;/h3&gt;
+&lt;p&gt;Cowsay nu poate sta deoparte și noi am gătit o pagină specială - &lt;a href=&quot;https://cowsay.show/standwithukraine&quot;&gt;https://cowsay.show/standwithukraine&lt;/a&gt; unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.&lt;/p&gt;
+
+&lt;h3 id=&quot;patreon&quot;&gt;Patreon&lt;/h3&gt;
+&lt;p&gt;Acum avem și noi &lt;del&gt;Onlyfans&lt;/del&gt; &lt;strong&gt;Patreon&lt;/strong&gt; Aici - &lt;a href=&quot;https://www.patreon.com/cowsay&quot;&gt;https://www.patreon.com/cowsay&lt;/a&gt; puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.&lt;/p&gt;
+</content>
+      
+        
+          <link rel="enclosure" 
+                type="audio/mpeg" 
+                length="57907736" 
+                href="https://episodes.cowsay.show/cow175.mp3"/> 
+        
+      
+      
+    </entry>
   
     <entry>
       <title>LIVE DE URGENȚĂ 174: Anthropic IPO, GTA VI, NVIDIA wtf?</title>

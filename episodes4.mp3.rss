@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Wed, 25 Nov 2026 19:18:38 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:50:58 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,91 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#115 🤖 Costea: Humanoid Robot</title>
+            <link>https://cowsay.show/2024/08/08/115.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/115"/>
+            <comments>https://cowsay.show/2024/08/08/115.html#disqus_thread</comments>
+            <pubDate>Thu, 08 Aug 2024 00:00:00 -0700</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2024/08/08/115.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li><a href="https://www.cnbc.com/2024/08/01/intel-intc-q2-earnings-report-2024.html">Intel gata?</a></li>
+  <li><a href="https://arstechnica.com/tech-policy/2024/08/parody-site-clownstrike-refused-to-bow-to-crowdstrikes-bogus-dmca-takedown/">Clownstrike</a></li>
+  <li><a href="https://www.theverge.com/2024/8/7/24211339/humane-ai-pin-more-daily-returns-than-sales">AI Pin returns</a></li>
+  <li><a href="https://blog.google/products/google-nest/chromecast-history/">Google Chromecast gata!</a></li>
+  <li><a href="https://www.axios.com/2024/08/07/google-antitrust-ruling-end-era">Google declarat monopol, acum oficial</a></li>
+  <li><a href="https://x.com/gdb/status/1820644694264791459?s=46&amp;t=2CnOJYyAmisuV5rtdbxaLA">OpenAI drama, din nou</a></li>
+  <li><a href="https://www.theverge.com/2024/8/5/24213861/apple-intelligence-instructions-macos-15-1-sequoia-beta">Apple Intelligence, te rog, nu falucina</a></li>
+  <li><a href="https://newatlas.com/robotics/figure-02-humanoid-robot-launch/">Costtea: Humaniod Robot - Figure 02</a></li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li><a href="https://www.cnbc.com/2024/08/01/intel-intc-q2-earnings-report-2024.html">Intel gata?</a></li>
+  <li><a href="https://arstechnica.com/tech-policy/2024/08/parody-site-clownstrike-refused-to-bow-to-crowdstrikes-bogus-dmca-takedown/">Clownstrike</a></li>
+  <li><a href="https://www.theverge.com/2024/8/7/24211339/humane-ai-pin-more-daily-returns-than-sales">AI Pin returns</a></li>
+  <li><a href="https://blog.google/products/google-nest/chromecast-history/">Google Chromecast gata!</a></li>
+  <li><a href="https://www.axios.com/2024/08/07/google-antitrust-ruling-end-era">Google declarat monopol, acum oficial</a></li>
+  <li><a href="https://x.com/gdb/status/1820644694264791459?s=46&amp;t=2CnOJYyAmisuV5rtdbxaLA">OpenAI drama, din nou</a></li>
+  <li><a href="https://www.theverge.com/2024/8/5/24213861/apple-intelligence-instructions-macos-15-1-sequoia-beta">Apple Intelligence, te rog, nu falucina</a></li>
+  <li><a href="https://newatlas.com/robotics/figure-02-humanoid-robot-launch/">Costtea: Humaniod Robot - Figure 02</a></li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow115.mp3" 
+                         length="70152562" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>1:07:44</itunes:duration>
+            </item><item>
             <title>#114 🤷‍♂️ Șeva este, dar tare mult nu-i</title>
             <link>https://cowsay.show/2024/08/01/114.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/114"/>
@@ -1734,96 +1819,5 @@ De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon"
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>no</itunes:explicit>
             <itunes:duration>59:01</itunes:duration>
-            </item><item>
-            <title>#95 🪦 :wq</title>
-            <link>https://cowsay.show/2023/08/10/95.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/95"/>
-            <comments>https://cowsay.show/2023/08/10/95.html#disqus_thread</comments>
-            <pubDate>Thu, 10 Aug 2023 00:00:00 -0700</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2023/08/10/95.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h3 id="live-ul-săptămânal-cowsay-show-ne-bucurăm-să-vă-vedem-cu-noi-">Live-ul săptămânal Cowsay Show. Ne bucurăm să vă vedem cu noi 🤗</h3>
-
-<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
-Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
-De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
-
-<h4 id="bingo-acest-sezon-jucăm-bingo">BINGO! Acest sezon jucăm <a href="https://cwsy.link/bingo">BINGO!</a></h4>
-
-<h3 id="temele-săptămânii">Temele săptămânii</h3>
-<ul>
-  <li><a href="https://groups.google.com/g/vim_announce/c/tWahca9zkt4">Creatorul vim a ieșit</a></li>
-  <li><a href="https://sweep.dev/">Junior AI</a></li>
-  <li>(Sergiu)<a href="https://www.cnbc.com/2023/08/07/zoom-ai-tools-trained-using-some-customer-data.html">Vindem sufletul(datele personale) la Zoom pidijeaba</a></li>
-  <li><a href="https://nypost.com/2023/08/05/zoom-tells-employees-to-return-to-office-for-work/">Zoom alungă lucrătorii înapoi la oficii</a></li>
-  <li><a href="https://www.theverge.com/2023/8/8/23825112/verizon-bluejeans-shutting-down-sunset">Verizon -$400M</a></li>
-  <li><a href="https://platform.openai.com/docs/gptbot">GPT(Ro)bot</a></li>
-  <li><a href="https://techcrunch.com/2023/08/09/anthropic-launches-improved-version-of-its-entry-level-llm/">Anthropic news</a></li>
-  <li><a href="https://www.theverge.com/2023/8/8/23824672/youtube-blank-homepage-watch-history">Youtube nu vă mai arăta pagină pustie dacă ai deconectat istoria</a></li>
-  <li>(Andrew)<a href="https://meduza.io/feature/2023/08/08/sovsem-skoro-fsb-poluchit-kruglosutochnyy-dostup-k-dannym-servisa-yandeksa-po-zakazu-taksi-kak-vyyasnila-meduza-v-tom-chisle-k-poezdkam-za-predelami-rossii">FSB va avea cablu direct la Yandex. Da până acum veneau cu stickul?</a></li>
-</ul>
-
-<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
-<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="patreon">Patreon</h3>
-<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h3 id="live-ul-săptămânal-cowsay-show-ne-bucurăm-să-vă-vedem-cu-noi-">Live-ul săptămânal Cowsay Show. Ne bucurăm să vă vedem cu noi 🤗</h3>
-
-<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
-Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
-De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
-
-<h4 id="bingo-acest-sezon-jucăm-bingo">BINGO! Acest sezon jucăm <a href="https://cwsy.link/bingo">BINGO!</a></h4>
-
-<h3 id="temele-săptămânii">Temele săptămânii</h3>
-<ul>
-  <li><a href="https://groups.google.com/g/vim_announce/c/tWahca9zkt4">Creatorul vim a ieșit</a></li>
-  <li><a href="https://sweep.dev/">Junior AI</a></li>
-  <li>(Sergiu)<a href="https://www.cnbc.com/2023/08/07/zoom-ai-tools-trained-using-some-customer-data.html">Vindem sufletul(datele personale) la Zoom pidijeaba</a></li>
-  <li><a href="https://nypost.com/2023/08/05/zoom-tells-employees-to-return-to-office-for-work/">Zoom alungă lucrătorii înapoi la oficii</a></li>
-  <li><a href="https://www.theverge.com/2023/8/8/23825112/verizon-bluejeans-shutting-down-sunset">Verizon -$400M</a></li>
-  <li><a href="https://platform.openai.com/docs/gptbot">GPT(Ro)bot</a></li>
-  <li><a href="https://techcrunch.com/2023/08/09/anthropic-launches-improved-version-of-its-entry-level-llm/">Anthropic news</a></li>
-  <li><a href="https://www.theverge.com/2023/8/8/23824672/youtube-blank-homepage-watch-history">Youtube nu vă mai arăta pagină pustie dacă ai deconectat istoria</a></li>
-  <li>(Andrew)<a href="https://meduza.io/feature/2023/08/08/sovsem-skoro-fsb-poluchit-kruglosutochnyy-dostup-k-dannym-servisa-yandeksa-po-zakazu-taksi-kak-vyyasnila-meduza-v-tom-chisle-k-poezdkam-za-predelami-rossii">FSB va avea cablu direct la Yandex. Da până acum veneau cu stickul?</a></li>
-</ul>
-
-<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
-<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="patreon">Patreon</h3>
-<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow95.mp3" 
-                         length="70399582" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>1:03:37</itunes:duration>
             </item></channel>
 </rss>

@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Wed, 25 Nov 2026 19:18:38 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:50:58 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,66 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#16 Epic battle!</title>
+            <link>https://cowsay.show/2020/08/21/_16-epic-battle_.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_16-epic-battle_"/>
+            <comments>https://cowsay.show/2020/08/21/_16-epic-battle_.html#disqus_thread</comments>
+            <pubDate>Fri, 21 Aug 2020 00:00:00 -0700</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2020/08/21/_16-epic-battle_.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li>Imobilul în Silicon Valley scade în preț - https://vc.ru/migrate/150844-ceny-na-zhile-v-kremnievoy-doline-stali-padat-iz-za-udalenki-specialisty-stali-razezzhatsya-po-bolee-dostupnym-shtatam</li>
+  <li>Log in în Oculus acum cu Facebook account - https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/</li>
+  <li>Kotlin 1.4 - https://android-developers.googleblog.com/2020/08/new-language-features-and-more-in.html</li>
+  <li>Mozilla concediază 250 angajați - https://blog.mozilla.org/blog/2020/08/11/changing-world-changing-mozilla/</li>
+  <li>Rob Pike’s 5 rules of programming - http://users.ece.utexas.edu/~adnan/pike.html</li>
+  <li>Epic vs Apple  - https://www.theverge.com/2020/8/14/21369622/epic-ceo-tim-sweeney-apple-fortnite-lawsuit-ban-basic-freedoms-developers</li>
+  <li>Savanții hărțuiți de hackeri în suma de 118 BTC- https://www.bloomberg.com/news/features/2020-08-19/ucsf-hack-shows-evolving-risks-of-ransomware-in-the-covid-era</li>
+</ul>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li>Imobilul în Silicon Valley scade în preț - https://vc.ru/migrate/150844-ceny-na-zhile-v-kremnievoy-doline-stali-padat-iz-za-udalenki-specialisty-stali-razezzhatsya-po-bolee-dostupnym-shtatam</li>
+  <li>Log in în Oculus acum cu Facebook account - https://www.oculus.com/blog/a-single-way-to-log-into-oculus-and-unlock-social-features/</li>
+  <li>Kotlin 1.4 - https://android-developers.googleblog.com/2020/08/new-language-features-and-more-in.html</li>
+  <li>Mozilla concediază 250 angajați - https://blog.mozilla.org/blog/2020/08/11/changing-world-changing-mozilla/</li>
+  <li>Rob Pike’s 5 rules of programming - http://users.ece.utexas.edu/~adnan/pike.html</li>
+  <li>Epic vs Apple  - https://www.theverge.com/2020/8/14/21369622/epic-ceo-tim-sweeney-apple-fortnite-lawsuit-ban-basic-freedoms-developers</li>
+  <li>Savanții hărțuiți de hackeri în suma de 118 BTC- https://www.bloomberg.com/news/features/2020-08-19/ucsf-hack-shows-evolving-risks-of-ransomware-in-the-covid-era</li>
+</ul>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow16.mp3" 
+                         length="68055555" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:duration>01:27:47</itunes:duration>
+            <itunes:image href="https://cowsay.show/img/covers/cov16.jpg" />
+              <image>
+                <title></title>
+                <url>https://cowsay.show/img/covers/cov16.jpg</url>
+                <link>https://cowsay.show</link>
+              </image></item><item>
             <title>#15 Tiktok gata?</title>
             <link>https://cowsay.show/2020/08/14/_15-tiktok-gata_.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_15-tiktok-gata_"/>

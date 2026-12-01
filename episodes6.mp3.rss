@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Wed, 25 Nov 2026 19:18:38 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:50:58 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,77 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#75 De asta se ocupă alt 💼 departament</title>
+            <link>https://cowsay.show/2023/01/12/75.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/75"/>
+            <comments>https://cowsay.show/2023/01/12/75.html#disqus_thread</comments>
+            <pubDate>Thu, 12 Jan 2023 00:00:00 -0800</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2023/01/12/75.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://edition.cnn.com/travel/article/faa-ground-stop-causes/index.html">Cer curat peste SUA pentru 2 ore</a></li>
+  <li><a href="https://2022.stateofjs.com/en-us/">State of JS 2022</a></li>
+  <li><a href="https://www.theverge.com/2023/1/11/23550470/microsoft-employees-unlimited-time-off-2023">Vacanță (ne)limitată la Microsoft</a></li>
+  <li><a href="https://twitter.com/nonmayorpete/status/1612664664214892551">Microsoft arendează ChatGPT</a></li>
+  <li><a href="https://valle-demo.github.io/">3 secunde și glasul tău nu mai e doar al tău…</a></li>
+  <li><a href="https://twitter.com/molly0xFFF/status/1612944868111794176">Yet another crypto success(not) story</a></li>
+  <li><a href="https://www.wired.com/story/meta-surveillance-capitalism/">End of surveillance capitalism?</a></li>
+</ul>
+
+<h2 id="vanea-la-mulți-ani">Vanea, La Mulți Ani!!!</h2>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o <a href="https://cwsy.link/ukraine">pagină specială</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://edition.cnn.com/travel/article/faa-ground-stop-causes/index.html">Cer curat peste SUA pentru 2 ore</a></li>
+  <li><a href="https://2022.stateofjs.com/en-us/">State of JS 2022</a></li>
+  <li><a href="https://www.theverge.com/2023/1/11/23550470/microsoft-employees-unlimited-time-off-2023">Vacanță (ne)limitată la Microsoft</a></li>
+  <li><a href="https://twitter.com/nonmayorpete/status/1612664664214892551">Microsoft arendează ChatGPT</a></li>
+  <li><a href="https://valle-demo.github.io/">3 secunde și glasul tău nu mai e doar al tău…</a></li>
+  <li><a href="https://twitter.com/molly0xFFF/status/1612944868111794176">Yet another crypto success(not) story</a></li>
+  <li><a href="https://www.wired.com/story/meta-surveillance-capitalism/">End of surveillance capitalism?</a></li>
+</ul>
+
+<h2 id="vanea-la-mulți-ani">Vanea, La Mulți Ani!!!</h2>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o <a href="https://cwsy.link/ukraine">pagină specială</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow75.mp3" 
+                         length="85476493" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>0:58:33</itunes:duration>
+            </item><item>
             <title>#74 Anul trecut a fost unul 🪨 greu...</title>
             <link>https://cowsay.show/2023/01/05/74.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/74"/>
@@ -1092,74 +1163,6 @@ It is only necessary for hosting remotely.
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>no</itunes:explicit>
             <itunes:duration>01:02:06</itunes:duration>
-            <itunes:image href="https://cowsay.show/img/covers/default.png" />
-              <image>
-                <title></title>
-                <url>https://cowsay.show/img/covers/default.png</url>
-                <link>https://cowsay.show</link>
-              </image></item><item>
-            <title>#56 🔫 An Epic outcome</title>
-            <link>https://cowsay.show/2021/10/01/_56-an-epic-outcome.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_56-an-epic-outcome"/>
-            <comments>https://cowsay.show/2021/10/01/_56-an-epic-outcome.html#disqus_thread</comments>
-            <pubDate>Fri, 01 Oct 2021 00:00:00 -0700</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2021/10/01/_56-an-epic-outcome.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://www.axios.com/facebook-ray-ban-wayfarer-stories-5f113bfa-797f-4e2d-b99c-7d65a8726607.html">Facebook Rayban</a></li>
-  <li><a href="https://www.msn.com/en-us/news/us/facebook-sorry-for-primates-label-on-video-of-black-men/ar-AAO6tmX">Rasizm sau inginerie? Confuz de categorizare la Facebook</a></li>
-  <li><a href="https://twitter.com/stevewoz/status/1437234689786347523?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1437234689786347523%7Ctwgr%5E%7Ctwcon%5Es1_&amp;ref_url=https%3A%2F%2Fd-3329917072794159452.ampproject.net%2F2109032350000%2Fframe.html">Wozniac va face cerul mai curat</a></li>
-  <li><a href="https://www.postgresql.org/about/news/trademark-actions-against-the-postgresql-community-2302/">PosgreSQL mai nu și-au pierdut marca comercială</a></li>
-  <li><a href="https://www.bnl.gov/newsroom/news.php?a=119023">Minutul de știință de la Vlad</a></li>
-  <li><a href="https://www.epicgames.com/store/en-US/p/kid-a-mnesia-exhibition">Radiohead face expoziție în Fortnite</a></li>
-  <li><a href="https://www.theverge.com/2021/9/10/22662320/epic-apple-ruling-injunction-judge-court-app-store">Epic aproape a câșticat contra Apple</a></li>
-  <li><a href="https://www.inputmag.com/tech/apple-blocked-the-flicktype-watch-keyboard-then-announced-a-clone-of-it">Apple tot continuă să fure tehnologii de la dezvoltători fără ai plăti</a></li>
-</ul>
-
-<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
-<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://www.axios.com/facebook-ray-ban-wayfarer-stories-5f113bfa-797f-4e2d-b99c-7d65a8726607.html">Facebook Rayban</a></li>
-  <li><a href="https://www.msn.com/en-us/news/us/facebook-sorry-for-primates-label-on-video-of-black-men/ar-AAO6tmX">Rasizm sau inginerie? Confuz de categorizare la Facebook</a></li>
-  <li><a href="https://twitter.com/stevewoz/status/1437234689786347523?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1437234689786347523%7Ctwgr%5E%7Ctwcon%5Es1_&amp;ref_url=https%3A%2F%2Fd-3329917072794159452.ampproject.net%2F2109032350000%2Fframe.html">Wozniac va face cerul mai curat</a></li>
-  <li><a href="https://www.postgresql.org/about/news/trademark-actions-against-the-postgresql-community-2302/">PosgreSQL mai nu și-au pierdut marca comercială</a></li>
-  <li><a href="https://www.bnl.gov/newsroom/news.php?a=119023">Minutul de știință de la Vlad</a></li>
-  <li><a href="https://www.epicgames.com/store/en-US/p/kid-a-mnesia-exhibition">Radiohead face expoziție în Fortnite</a></li>
-  <li><a href="https://www.theverge.com/2021/9/10/22662320/epic-apple-ruling-injunction-judge-court-app-store">Epic aproape a câșticat contra Apple</a></li>
-  <li><a href="https://www.inputmag.com/tech/apple-blocked-the-flicktype-watch-keyboard-then-announced-a-clone-of-it">Apple tot continuă să fure tehnologii de la dezvoltători fără ai plăti</a></li>
-</ul>
-
-<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
-<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow56.mp3" 
-                         length="60532045" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>0:56:23</itunes:duration>
             <itunes:image href="https://cowsay.show/img/covers/default.png" />
               <image>
                 <title></title>
