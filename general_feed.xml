@@ -4,7 +4,7 @@
   <title>Cowsay Show</title>
   <link href="https://cowsay.show/general_feed.xml" rel="self"/>
   <link href="https://cowsay.show"/>
-  <updated>2026-12-01T12:50:58-07:00</updated>
+  <updated>2026-12-01T13:21:12-07:00</updated>
   <id>https://cowsay.show/</id>
   <author>
     <name>Cowsay Crew ©</name>
@@ -18,7 +18,7 @@
       <updated>2026-12-01T00:00:00-07:00</updated>
       <id>https://cowsay.show/2026/12/01/175</id>
       <content type="html">&lt;script&gt;
-  window.playerConfiguration = {&quot;options&quot;:{&quot;theme&quot;:&quot;default&quot;,&quot;startPanel&quot;:&quot;ChapterMarks&quot;},&quot;extensions&quot;:{&quot;ChapterMarks&quot;:{},&quot;EpisodeInfo&quot;:{},&quot;Playlist&quot;:{}},&quot;title&quot;:null,&quot;episode&quot;:{&quot;media&quot;:{&quot;mp3&quot;:&quot;https://episodes.cowsay.show/cow175.mp3&quot;},&quot;coverUrl&quot;:&quot;https://cowsay.show/img/logo-360x360.png&quot;,&quot;title&quot;:&quot;Live 175: Anthropic broke encryption?, OpenAI strikes back, Claude Saboteur&quot;,&quot;subtitle&quot;:&quot;&quot;,&quot;url&quot;:&quot;https://cowsay.show/2026/12/01/175.html&quot;,&quot;description&quot;:null,&quot;chaptermarks&quot;:[{&quot;start&quot;:&quot;00:00:00.000 &quot;,&quot;title&quot;:&quot;Intro&quot;},{&quot;start&quot;:&quot;00:02:09.158 &quot;,&quot;title&quot;:&quot;Pervert glasses, cuvântul anului Macquarie&quot;},{&quot;start&quot;:&quot;00:08:47.970 &quot;,&quot;title&quot;:&quot;Claude acuzat că sabotează cercetarea AI&quot;},{&quot;start&quot;:&quot;00:22:18.930 &quot;,&quot;title&quot;:&quot;Anthropic și criptografia post-cuantică: mult fum&quot;},{&quot;start&quot;:&quot;00:33:31.622 &quot;,&quot;title&quot;:&quot;Gemini blochează conturi Google întregi&quot;},{&quot;start&quot;:&quot;00:43:20.000 &quot;,&quot;title&quot;:&quot;Agenții AI cumpără oferte false&quot;},{&quot;start&quot;:&quot;00:52:36.562 &quot;,&quot;title&quot;:&quot;Jensen Huang și audierile din Congres&quot;},{&quot;start&quot;:&quot;00:58:19.000 &quot;,&quot;title&quot;:&quot;Outro&quot;}]}}
+  window.playerConfiguration = {&quot;options&quot;:{&quot;theme&quot;:&quot;default&quot;,&quot;startPanel&quot;:&quot;ChapterMarks&quot;},&quot;extensions&quot;:{&quot;ChapterMarks&quot;:{},&quot;EpisodeInfo&quot;:{},&quot;Playlist&quot;:{}},&quot;title&quot;:null,&quot;episode&quot;:{&quot;media&quot;:{&quot;mp3&quot;:&quot;https://episodes.cowsay.show/cow175-rev1.mp3&quot;},&quot;coverUrl&quot;:&quot;https://cowsay.show/img/logo-360x360.png&quot;,&quot;title&quot;:&quot;Live 175: Anthropic broke encryption?, OpenAI strikes back, Claude Saboteur&quot;,&quot;subtitle&quot;:&quot;&quot;,&quot;url&quot;:&quot;https://cowsay.show/2026/12/01/175.html&quot;,&quot;description&quot;:null,&quot;chaptermarks&quot;:[{&quot;start&quot;:&quot;00:00:00.000 &quot;,&quot;title&quot;:&quot;Intro&quot;},{&quot;start&quot;:&quot;00:02:08.473 &quot;,&quot;title&quot;:&quot;Pervert glasses, cuvântul anului Macquarie&quot;},{&quot;start&quot;:&quot;00:08:47.285 &quot;,&quot;title&quot;:&quot;Claude acuzat că sabotează cercetarea AI&quot;},{&quot;start&quot;:&quot;00:22:18.245 &quot;,&quot;title&quot;:&quot;Anthropic și criptografia post-cuantică: mult fum&quot;},{&quot;start&quot;:&quot;00:33:30.937 &quot;,&quot;title&quot;:&quot;Gemini blochează conturi Google întregi&quot;},{&quot;start&quot;:&quot;00:43:19.315 &quot;,&quot;title&quot;:&quot;Agenții AI cumpără oferte false&quot;},{&quot;start&quot;:&quot;00:52:35.877 &quot;,&quot;title&quot;:&quot;Jensen Huang și audierile din Congres&quot;},{&quot;start&quot;:&quot;00:58:18.315 &quot;,&quot;title&quot;:&quot;Outro&quot;}]}}
 &lt;/script&gt;
 
 &lt;script class=&quot;podigee-podcast-player&quot; data-configuration=&quot;playerConfiguration&quot; src=&quot;https://cowsay.show/podigee-player/javascripts/podigee-podcast-player.js&quot;&gt;
@@ -55,8 +55,8 @@ De asemenea apreciem susținerea voastră pe &lt;a href=&quot;https://www.patreo
         
           <link rel="enclosure" 
                 type="audio/mpeg" 
-                length="57907736" 
-                href="https://episodes.cowsay.show/cow175.mp3"/> 
+                length="57896869" 
+                href="https://episodes.cowsay.show/cow175-rev1.mp3"/> 
         
       
       

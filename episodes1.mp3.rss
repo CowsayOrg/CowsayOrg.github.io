@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Tue, 01 Dec 2026 12:50:58 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:21:12 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -109,23 +109,23 @@ De asemenea apreciem susținerea voastră pe <a href="https://www.patreon.com/co
 <h3 id="patreon">Patreon</h3>
 <p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://www.patreon.com/cowsay">https://www.patreon.com/cowsay</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
 ]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow175.mp3" 
-                         length="57907736" 
+            <enclosure url="https://episodes.cowsay.show/cow175-rev1.mp3" 
+                         length="57896869" 
                          type="audio/mpeg" />
             <itunes:keywords></itunes:keywords>
             <itunes:subtitle></itunes:subtitle>
             <itunes:summary></itunes:summary>
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>0:58:37</itunes:duration>
+            <itunes:duration>0:58:36</itunes:duration>
             <psc:chapters version="1.1" xmlns:psc="http://podlove.org/simple-chapters"><psc:chapter start="00:00:00.000" title="Intro" />
-              <psc:chapter start="00:02:09.158" title="Pervert glasses, cuvântul anului Macquarie" />
-              <psc:chapter start="00:08:47.970" title="Claude acuzat că sabotează cercetarea AI" />
-              <psc:chapter start="00:22:18.930" title="Anthropic și criptografia post-cuantică: mult fum" />
-              <psc:chapter start="00:33:31.622" title="Gemini blochează conturi Google întregi" />
-              <psc:chapter start="00:43:20.000" title="Agenții AI cumpără oferte false" />
-              <psc:chapter start="00:52:36.562" title="Jensen Huang și audierile din Congres" />
-              <psc:chapter start="00:58:19.000" title="Outro" />
+              <psc:chapter start="00:02:08.473" title="Pervert glasses, cuvântul anului Macquarie" />
+              <psc:chapter start="00:08:47.285" title="Claude acuzat că sabotează cercetarea AI" />
+              <psc:chapter start="00:22:18.245" title="Anthropic și criptografia post-cuantică: mult fum" />
+              <psc:chapter start="00:33:30.937" title="Gemini blochează conturi Google întregi" />
+              <psc:chapter start="00:43:19.315" title="Agenții AI cumpără oferte false" />
+              <psc:chapter start="00:52:35.877" title="Jensen Huang și audierile din Congres" />
+              <psc:chapter start="00:58:18.315" title="Outro" />
               
             </psc:chapters></item><item>
             <title>LIVE DE URGENȚĂ 174: Anthropic IPO, GTA VI, NVIDIA wtf?</title>
