@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Tue, 01 Dec 2026 13:21:12 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:33:19 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,103 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#96 🎪 Boșii remote-urilor noastre</title>
+            <link>https://cowsay.show/2023/08/17/96.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/96"/>
+            <comments>https://cowsay.show/2023/08/17/96.html#disqus_thread</comments>
+            <pubDate>Thu, 17 Aug 2023 00:00:00 -0700</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2023/08/17/96.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h3 id="live-ul-săptămânal-cowsay-show-ne-bucurăm-să-vă-vedem-cu-noi-">Live-ul săptămânal Cowsay Show. Ne bucurăm să vă vedem cu noi 🤗</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h4 id="bingo-acest-sezon-jucăm-bingo">BINGO! Acest sezon jucăm <a href="https://cwsy.link/bingo">BINGO!</a></h4>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li>Debian - 30 de ani!: https://bits.debian.org/2023/08/debian-turns-30.html</li>
+  <li>80% de boți regretă revenirea la work from office: https://www.cnbc.com/2023/08/11/80percent-of-bosses-say-they-regret-earlier-return-to-office-plans.html</li>
+  <li>Unii boși nu mai vor remote, dar nu din cauza productivității: https://www.okdoomer.io/heres-why-they-want-you-back-at-the-office-so-bad/</li>
+  <li>Acum oamenii sunt mai răi la soluționarea CAPTCHA: https://qz.com/ai-bots-recaptcha-turing-test-websites-authenticity-1850734350</li>
+  <li>MetaGPT: https://arxiv.org/pdf/2308.00352.pdf</li>
+  <li>Un absent la banca Irlandeză: https://www.theguardian.com/business/2023/aug/16/bank-of-ireland-apologises-after-it-glitch-let-customers-withdraw-money-they-didnt-have</li>
+  <li>Virgin Galactig, maxi-taxi tău în cosmos: https://www.virgingalactic.com/news</li>
+  <li>$15k jailbreak pentru Tesla: https://electrek.co/2023/08/03/hackers-manage-unlock-tesla-software-locked-features/</li>
+  <li>AI polițist rutier surprinzător de eficient: https://www.bbc.com/news/uk-england-cornwall-66508840</li>
+  <li>e-Signatures in Google Docs: https://www.theverge.com/2023/8/10/23826970/google-docs-drive-esignature-support-beta</li>
+  <li>Google adaugă post quantum encryption în Ghrome: https://www.theregister.com/2023/08/12/google_chrome_kem/</li>
+  <li>India web browser: https://www.theregister.com/2023/08/10/indian_web_browser_development_challenge/</li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h3 id="live-ul-săptămânal-cowsay-show-ne-bucurăm-să-vă-vedem-cu-noi-">Live-ul săptămânal Cowsay Show. Ne bucurăm să vă vedem cu noi 🤗</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h4 id="bingo-acest-sezon-jucăm-bingo">BINGO! Acest sezon jucăm <a href="https://cwsy.link/bingo">BINGO!</a></h4>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li>Debian - 30 de ani!: https://bits.debian.org/2023/08/debian-turns-30.html</li>
+  <li>80% de boți regretă revenirea la work from office: https://www.cnbc.com/2023/08/11/80percent-of-bosses-say-they-regret-earlier-return-to-office-plans.html</li>
+  <li>Unii boși nu mai vor remote, dar nu din cauza productivității: https://www.okdoomer.io/heres-why-they-want-you-back-at-the-office-so-bad/</li>
+  <li>Acum oamenii sunt mai răi la soluționarea CAPTCHA: https://qz.com/ai-bots-recaptcha-turing-test-websites-authenticity-1850734350</li>
+  <li>MetaGPT: https://arxiv.org/pdf/2308.00352.pdf</li>
+  <li>Un absent la banca Irlandeză: https://www.theguardian.com/business/2023/aug/16/bank-of-ireland-apologises-after-it-glitch-let-customers-withdraw-money-they-didnt-have</li>
+  <li>Virgin Galactig, maxi-taxi tău în cosmos: https://www.virgingalactic.com/news</li>
+  <li>$15k jailbreak pentru Tesla: https://electrek.co/2023/08/03/hackers-manage-unlock-tesla-software-locked-features/</li>
+  <li>AI polițist rutier surprinzător de eficient: https://www.bbc.com/news/uk-england-cornwall-66508840</li>
+  <li>e-Signatures in Google Docs: https://www.theverge.com/2023/8/10/23826970/google-docs-drive-esignature-support-beta</li>
+  <li>Google adaugă post quantum encryption în Ghrome: https://www.theregister.com/2023/08/12/google_chrome_kem/</li>
+  <li>India web browser: https://www.theregister.com/2023/08/10/indian_web_browser_development_challenge/</li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow96.mp3" 
+                         length="64283730" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>59:01</itunes:duration>
+            </item><item>
             <title>#95 🪦 :wq</title>
             <link>https://cowsay.show/2023/08/10/95.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/95"/>
@@ -1512,80 +1609,5 @@ It is only necessary for hosting remotely.
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>no</itunes:explicit>
             <itunes:duration>1:05:20</itunes:duration>
-            </item><item>
-            <title>#76 Despre suferințile 😣 siliconului...</title>
-            <link>https://cowsay.show/2023/01/19/76.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/76"/>
-            <comments>https://cowsay.show/2023/01/19/76.html#disqus_thread</comments>
-            <pubDate>Thu, 19 Jan 2023 00:00:00 -0800</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2023/01/19/76.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://www.apple.com/mac-mini/">Mac-uri noi, mai scumpe și mai ieftine</a></li>
-  <li><a href="https://arstechnica.com/gadgets/2023/01/new-sony-walkman-music-players-feature-stunning-good-looks-android-12/">Sony Walkman</a></li>
-  <li><a href="https://www.wsj.com/video/series/news-explainers/elon-musks-tesla-tweets-trial-what-to-know/F2050DB1-EEB9-4489-9636-9569FD6F1C38?mod=e2fb&amp;fbclid=IwAR0oMZS3QF_UCBDBSc-c9LiaoIJQWUjlblwFpcCVY-98gnj8n7HFj2v_NfE">Boomerang Twits pentru Musk</a></li>
-  <li><a href="https://gizmodo.com/cnet-chatgpt-ai-articles-publish-for-months-1849976921">CNET deja folosește ChatGPT pentru articole</a></li>
-  <li><a href="https://techcrunch.com/2023/01/17/that-microsoft-deal-isnt-exclusive-video-is-coming-and-more-from-openai-ceo-sam-altman/?tpcc=tcplusfacebook&amp;fbclid=IwAR31Z_g6vRwcN3pevo8kF1tcGnuKzdQnu4Y5P_AmoYCnuOUS4Vlb8EdCAyo&amp;guccounter=1&amp;guce_referrer=aHR0cHM6Ly9sLmZhY2Vib29rLmNvbS8&amp;guce_referrer_sig=AQAAAGZcI7Xx0NEagqWlLa2me8xsRqAYCWO063xUajUsiA9VjZEIau3Cdv8nCaGJZUpvNJVeSFpqtoDsBSglasqXK_3m-FeBlDi8OBhR285x_O3i07TqDzr1MNclhIqInSWv49AiXDIMUxZZw0FkBocDAt8DNoClOeM5iTuA37lBzTz6">Altman despre GPT 4</a></li>
-  <li><a href="https://www.theredhandfiles.com/chat-gpt-what-do-you-think/">Nick Cave zice că el suferă mai mult ca AI</a></li>
-  <li><a href="https://www.theverge.com/2023/1/17/23558516/ai-art-copyright-stable-diffusion-getty-images-lawsuit">Getty Images vs Stable Diffusion</a></li>
-  <li><a href="https://www.theverge.com/2023/1/18/23560375/twitter-auction-company-assets-headquarters-bird-statue-coffee-machines">Bunuri din oficiu Twitter din San Francisco la vânzare</a></li>
-  <li><a href="https://techcrunch.com/2023/01/18/microsoft-announces-10000-job-cuts-nearly-5-of-its-workforce/">Microsoft dă afară 10k oameni</a></li>
-  <li><a href="https://techcrunch.com/2023/01/18/boston-dynamics-latest-atlas-video-demos-a-robot-that-run-jump-and-now-grab-and-throw-things/?tpcc=tcplusfacebook&amp;fbclid=IwAR0u3Zf5JivoZNtJJ56XVXWCVpthsqGARTDbXdJekWZOH92UZ_lJpG6nY5I&amp;guccounter=1&amp;guce_referrer=aHR0cHM6Ly9sLmZhY2Vib29rLmNvbS8&amp;guce_referrer_sig=AQAAAFrd1VCOA-pHjzsSPRBWa-hkRhJEYDhAvapQmsXbPEcdsCJN_RXbkQFxfXgusdknfDqcPCx48pybndgKY1qOY1PHymm7nrxeVwKqigGYwde3x9JYKid-eIl34qBGbJjnjN2Qz2dHjbZBsP9De8h0tWgPZU-oYJThdq3u5b-OKjJs">Boston Dynamics Atlas acum are mîini capabile</a></li>
-  <li><a href="https://www.theguardian.com/technology/2023/jan/17/free-the-nipple-meta-facebook-instagram">Free the nipples!</a></li>
-</ul>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o <a href="https://cwsy.link/ukraine">pagină specială</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
-<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://www.apple.com/mac-mini/">Mac-uri noi, mai scumpe și mai ieftine</a></li>
-  <li><a href="https://arstechnica.com/gadgets/2023/01/new-sony-walkman-music-players-feature-stunning-good-looks-android-12/">Sony Walkman</a></li>
-  <li><a href="https://www.wsj.com/video/series/news-explainers/elon-musks-tesla-tweets-trial-what-to-know/F2050DB1-EEB9-4489-9636-9569FD6F1C38?mod=e2fb&amp;fbclid=IwAR0oMZS3QF_UCBDBSc-c9LiaoIJQWUjlblwFpcCVY-98gnj8n7HFj2v_NfE">Boomerang Twits pentru Musk</a></li>
-  <li><a href="https://gizmodo.com/cnet-chatgpt-ai-articles-publish-for-months-1849976921">CNET deja folosește ChatGPT pentru articole</a></li>
-  <li><a href="https://techcrunch.com/2023/01/17/that-microsoft-deal-isnt-exclusive-video-is-coming-and-more-from-openai-ceo-sam-altman/?tpcc=tcplusfacebook&amp;fbclid=IwAR31Z_g6vRwcN3pevo8kF1tcGnuKzdQnu4Y5P_AmoYCnuOUS4Vlb8EdCAyo&amp;guccounter=1&amp;guce_referrer=aHR0cHM6Ly9sLmZhY2Vib29rLmNvbS8&amp;guce_referrer_sig=AQAAAGZcI7Xx0NEagqWlLa2me8xsRqAYCWO063xUajUsiA9VjZEIau3Cdv8nCaGJZUpvNJVeSFpqtoDsBSglasqXK_3m-FeBlDi8OBhR285x_O3i07TqDzr1MNclhIqInSWv49AiXDIMUxZZw0FkBocDAt8DNoClOeM5iTuA37lBzTz6">Altman despre GPT 4</a></li>
-  <li><a href="https://www.theredhandfiles.com/chat-gpt-what-do-you-think/">Nick Cave zice că el suferă mai mult ca AI</a></li>
-  <li><a href="https://www.theverge.com/2023/1/17/23558516/ai-art-copyright-stable-diffusion-getty-images-lawsuit">Getty Images vs Stable Diffusion</a></li>
-  <li><a href="https://www.theverge.com/2023/1/18/23560375/twitter-auction-company-assets-headquarters-bird-statue-coffee-machines">Bunuri din oficiu Twitter din San Francisco la vânzare</a></li>
-  <li><a href="https://techcrunch.com/2023/01/18/microsoft-announces-10000-job-cuts-nearly-5-of-its-workforce/">Microsoft dă afară 10k oameni</a></li>
-  <li><a href="https://techcrunch.com/2023/01/18/boston-dynamics-latest-atlas-video-demos-a-robot-that-run-jump-and-now-grab-and-throw-things/?tpcc=tcplusfacebook&amp;fbclid=IwAR0u3Zf5JivoZNtJJ56XVXWCVpthsqGARTDbXdJekWZOH92UZ_lJpG6nY5I&amp;guccounter=1&amp;guce_referrer=aHR0cHM6Ly9sLmZhY2Vib29rLmNvbS8&amp;guce_referrer_sig=AQAAAFrd1VCOA-pHjzsSPRBWa-hkRhJEYDhAvapQmsXbPEcdsCJN_RXbkQFxfXgusdknfDqcPCx48pybndgKY1qOY1PHymm7nrxeVwKqigGYwde3x9JYKid-eIl34qBGbJjnjN2Qz2dHjbZBsP9De8h0tWgPZU-oYJThdq3u5b-OKjJs">Boston Dynamics Atlas acum are mîini capabile</a></li>
-  <li><a href="https://www.theguardian.com/technology/2023/jan/17/free-the-nipple-meta-facebook-instagram">Free the nipples!</a></li>
-</ul>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o <a href="https://cwsy.link/ukraine">pagină specială</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
-<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow76.mp3" 
-                         length="89184520" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>1:02:45</itunes:duration>
             </item></channel>
 </rss>

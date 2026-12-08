@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Tue, 01 Dec 2026 13:21:12 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:33:19 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,62 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#17 Ruby on Top 🕎</title>
+            <link>https://cowsay.show/2020/08/28/_17-ruby-on-top-_.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_17-ruby-on-top-_"/>
+            <comments>https://cowsay.show/2020/08/28/_17-ruby-on-top-_.html#disqus_thread</comments>
+            <pubDate>Fri, 28 Aug 2020 00:00:00 -0700</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2020/08/28/_17-ruby-on-top-_.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li>Facebook cere scuze că Apple protejează datele utilizatorilor - https://www.theregister.com/2020/08/27/facebook_ios_ads/</li>
+  <li>Apple începe să piardă în război - https://techcrunch.com/2020/08/24/apple-ordered-to-not-block-epic-games-unreal-engine-but-fortnite-to-stay-off-app-store/</li>
+  <li>Search engine pentru 3d care (până ce) nu? lucrează - https://www.3dnatives.com/en/thangs-search-engine-for-3d-models-200820205/</li>
+  <li>AI zboară mai bine ca omul pe avioane de vânătoare - https://www.thedrive.com/the-war-zone/35947/navy-f-a-18-squadron-commanders-take-on-ai-repeatedly-beating-real-pilot-in-dogfight</li>
+  <li>Ruby is the best.. aproape - https://charliereese.ca/article/top-50-y-combinator-tech-startups#stats</li>
+</ul>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li>Facebook cere scuze că Apple protejează datele utilizatorilor - https://www.theregister.com/2020/08/27/facebook_ios_ads/</li>
+  <li>Apple începe să piardă în război - https://techcrunch.com/2020/08/24/apple-ordered-to-not-block-epic-games-unreal-engine-but-fortnite-to-stay-off-app-store/</li>
+  <li>Search engine pentru 3d care (până ce) nu? lucrează - https://www.3dnatives.com/en/thangs-search-engine-for-3d-models-200820205/</li>
+  <li>AI zboară mai bine ca omul pe avioane de vânătoare - https://www.thedrive.com/the-war-zone/35947/navy-f-a-18-squadron-commanders-take-on-ai-repeatedly-beating-real-pilot-in-dogfight</li>
+  <li>Ruby is the best.. aproape - https://charliereese.ca/article/top-50-y-combinator-tech-startups#stats</li>
+</ul>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow17.mp3" 
+                         length="68506086" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:duration>01:29:04</itunes:duration>
+            <itunes:image href="https://cowsay.show/img/covers/cov17.jpg" />
+              <image>
+                <title></title>
+                <url>https://cowsay.show/img/covers/cov17.jpg</url>
+                <link>https://cowsay.show</link>
+              </image></item><item>
             <title>#16 Epic battle!</title>
             <link>https://cowsay.show/2020/08/21/_16-epic-battle_.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_16-epic-battle_"/>

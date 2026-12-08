@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Tue, 01 Dec 2026 13:21:12 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:33:19 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,63 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#37 ♣️🏠 Vanea, skaji Clubhouse</title>
+            <link>https://cowsay.show/2021/02/19/_37-vanea_-skaji-clubhouse.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_37-vanea_-skaji-clubhouse"/>
+            <comments>https://cowsay.show/2021/02/19/_37-vanea_-skaji-clubhouse.html#disqus_thread</comments>
+            <pubDate>Fri, 19 Feb 2021 00:00:00 -0800</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2021/02/19/_37-vanea_-skaji-clubhouse.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://kotlinlang.org/docs/kotlin-foundation.html">Kotlin Foundation</a></li>
+  <li><a href="http://marc.merlins.org/linux/refundday/#:~:text=For%20those%20who%20hadn%27t,with%20the%20machine%20they%20bought">Cum a fost Windows refund day</a></li>
+  <li><a href="https://3dprintingindustry.com/news/ending-animal-testing-stuttgart-research-on-3d-printed-soft-tissue-substitute-184549/">3d printarea salvează animale</a></li>
+  <li><a href="https://www.vice.com/en/article/bvxb94/is-this-beverly-hills-cop-playing-sublimes-santeria-to-avoid-being-livestreamed">Ce să faci dacă nu vrei să fii filmat live</a></li>
+  <li><a href="https://www.tomshardware.com/news/intel-fires-back-at-apple-m1-processors-with-benchmarks">Intel se pozorăște</a></li>
+  <li><a href="https://about.fb.com/news/2021/02/changes-to-sharing-and-viewing-news-on-facebook-in-australia/amp/?__twitter_impression=true">Facebook contra Australia</a></li>
+  <li><a href="https://www.mastercard.com/news/perspectives/2021/why-mastercard-is-bringing-crypto-onto-our-network/?fbclid=IwAR0aXGEKwFabQO3S5ooXJRGtOjg6IcEAZKx_kb34tTxJFKmDhy8HCjbH4HU">Mastercard se gătește să îmbrațișeze crypto</a></li>
+  <li><a href="https://github.com/stypr/clubhouse-py">Intrați pe Clubhouse, dacă nu aveți iOS ap iaca utilită de consolă ;P</a></li>
+</ul>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://kotlinlang.org/docs/kotlin-foundation.html">Kotlin Foundation</a></li>
+  <li><a href="http://marc.merlins.org/linux/refundday/#:~:text=For%20those%20who%20hadn%27t,with%20the%20machine%20they%20bought">Cum a fost Windows refund day</a></li>
+  <li><a href="https://3dprintingindustry.com/news/ending-animal-testing-stuttgart-research-on-3d-printed-soft-tissue-substitute-184549/">3d printarea salvează animale</a></li>
+  <li><a href="https://www.vice.com/en/article/bvxb94/is-this-beverly-hills-cop-playing-sublimes-santeria-to-avoid-being-livestreamed">Ce să faci dacă nu vrei să fii filmat live</a></li>
+  <li><a href="https://www.tomshardware.com/news/intel-fires-back-at-apple-m1-processors-with-benchmarks">Intel se pozorăște</a></li>
+  <li><a href="https://about.fb.com/news/2021/02/changes-to-sharing-and-viewing-news-on-facebook-in-australia/amp/?__twitter_impression=true">Facebook contra Australia</a></li>
+  <li><a href="https://www.mastercard.com/news/perspectives/2021/why-mastercard-is-bringing-crypto-onto-our-network/?fbclid=IwAR0aXGEKwFabQO3S5ooXJRGtOjg6IcEAZKx_kb34tTxJFKmDhy8HCjbH4HU">Mastercard se gătește să îmbrațișeze crypto</a></li>
+  <li><a href="https://github.com/stypr/clubhouse-py">Intrați pe Clubhouse, dacă nu aveți iOS ap iaca utilită de consolă ;P</a></li>
+</ul>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow37.mp3" 
+                         length="53050626" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:duration>01:02:29</itunes:duration>
+            </item><item>
             <title>#36 Invalidate my 🍪 </title>
             <link>https://cowsay.show/2021/02/11/_36-invalidate-my-_.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_36-invalidate-my-_"/>
@@ -1159,62 +1216,6 @@ It is only necessary for hosting remotely.
               <image>
                 <title></title>
                 <url>https://cowsay.show/img/covers/cov18.jpg</url>
-                <link>https://cowsay.show</link>
-              </image></item><item>
-            <title>#17 Ruby on Top 🕎</title>
-            <link>https://cowsay.show/2020/08/28/_17-ruby-on-top-_.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_17-ruby-on-top-_"/>
-            <comments>https://cowsay.show/2020/08/28/_17-ruby-on-top-_.html#disqus_thread</comments>
-            <pubDate>Fri, 28 Aug 2020 00:00:00 -0700</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2020/08/28/_17-ruby-on-top-_.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li>Facebook cere scuze că Apple protejează datele utilizatorilor - https://www.theregister.com/2020/08/27/facebook_ios_ads/</li>
-  <li>Apple începe să piardă în război - https://techcrunch.com/2020/08/24/apple-ordered-to-not-block-epic-games-unreal-engine-but-fortnite-to-stay-off-app-store/</li>
-  <li>Search engine pentru 3d care (până ce) nu? lucrează - https://www.3dnatives.com/en/thangs-search-engine-for-3d-models-200820205/</li>
-  <li>AI zboară mai bine ca omul pe avioane de vânătoare - https://www.thedrive.com/the-war-zone/35947/navy-f-a-18-squadron-commanders-take-on-ai-repeatedly-beating-real-pilot-in-dogfight</li>
-  <li>Ruby is the best.. aproape - https://charliereese.ca/article/top-50-y-combinator-tech-startups#stats</li>
-</ul>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li>Facebook cere scuze că Apple protejează datele utilizatorilor - https://www.theregister.com/2020/08/27/facebook_ios_ads/</li>
-  <li>Apple începe să piardă în război - https://techcrunch.com/2020/08/24/apple-ordered-to-not-block-epic-games-unreal-engine-but-fortnite-to-stay-off-app-store/</li>
-  <li>Search engine pentru 3d care (până ce) nu? lucrează - https://www.3dnatives.com/en/thangs-search-engine-for-3d-models-200820205/</li>
-  <li>AI zboară mai bine ca omul pe avioane de vânătoare - https://www.thedrive.com/the-war-zone/35947/navy-f-a-18-squadron-commanders-take-on-ai-repeatedly-beating-real-pilot-in-dogfight</li>
-  <li>Ruby is the best.. aproape - https://charliereese.ca/article/top-50-y-combinator-tech-startups#stats</li>
-</ul>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow17.mp3" 
-                         length="68506086" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>yes</itunes:explicit>
-            <itunes:duration>01:29:04</itunes:duration>
-            <itunes:image href="https://cowsay.show/img/covers/cov17.jpg" />
-              <image>
-                <title></title>
-                <url>https://cowsay.show/img/covers/cov17.jpg</url>
                 <link>https://cowsay.show</link>
               </image></item></channel>
 </rss>

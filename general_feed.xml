@@ -4,13 +4,66 @@
   <title>Cowsay Show</title>
   <link href="https://cowsay.show/general_feed.xml" rel="self"/>
   <link href="https://cowsay.show"/>
-  <updated>2026-12-01T13:21:12-07:00</updated>
+  <updated>2026-12-08T12:33:19-07:00</updated>
   <id>https://cowsay.show/</id>
   <author>
     <name>Cowsay Crew ©</name>
     <email>vlad.drahnea@gmail.com</email>
   </author>
 
+  
+    <entry>
+      <title>Live 176: Post-Quantum Panic, Shopify & Laravel go Rust, Apple Watch hears all</title>
+      <link href="https://cowsay.show/2026/12/08/176.html"/>
+      <updated>2026-12-08T00:00:00-07:00</updated>
+      <id>https://cowsay.show/2026/12/08/176</id>
+      <content type="html">&lt;script&gt;
+  window.playerConfiguration = {&quot;options&quot;:{&quot;theme&quot;:&quot;default&quot;,&quot;startPanel&quot;:&quot;ChapterMarks&quot;},&quot;extensions&quot;:{&quot;ChapterMarks&quot;:{},&quot;EpisodeInfo&quot;:{},&quot;Playlist&quot;:{}},&quot;title&quot;:null,&quot;episode&quot;:{&quot;media&quot;:{&quot;mp3&quot;:&quot;https://episodes.cowsay.show/cow176.mp3&quot;},&quot;coverUrl&quot;:&quot;https://cowsay.show/img/logo-360x360.png&quot;,&quot;title&quot;:&quot;Live 176: Post-Quantum Panic, Shopify &amp; Laravel go Rust, Apple Watch hears all&quot;,&quot;subtitle&quot;:&quot;&quot;,&quot;url&quot;:&quot;https://cowsay.show/2026/12/08/176.html&quot;,&quot;description&quot;:null,&quot;chaptermarks&quot;:[{&quot;start&quot;:&quot;00:00:00.000 &quot;,&quot;title&quot;:&quot;Intro&quot;},{&quot;start&quot;:&quot;00:02:03.191 &quot;,&quot;title&quot;:&quot;Panica post-quantum prăbușește Bitcoin-ul&quot;},{&quot;start&quot;:&quot;00:13:17.523 &quot;,&quot;title&quot;:&quot;Jensen Huang audiat în Congres&quot;},{&quot;start&quot;:&quot;00:20:35.253 &quot;,&quot;title&quot;:&quot;Distilarea chineză expune secrete de stat&quot;},{&quot;start&quot;:&quot;00:25:07.101 &quot;,&quot;title&quot;:&quot;Shopify rescrie Rails în Rust&quot;},{&quot;start&quot;:&quot;00:33:30.033 &quot;,&quot;title&quot;:&quot;Taylor Otwell rescrie Laravel în Rust&quot;},{&quot;start&quot;:&quot;00:43:42.677 &quot;,&quot;title&quot;:&quot;Amazon lansează model open-weight&quot;},{&quot;start&quot;:&quot;00:51:02.493 &quot;,&quot;title&quot;:&quot;Agentul Muse de la Meta în UE&quot;},{&quot;start&quot;:&quot;00:53:58.753 &quot;,&quot;title&quot;:&quot;Claude Personal Finance conectat la bancă&quot;},{&quot;start&quot;:&quot;00:57:45.113 &quot;,&quot;title&quot;:&quot;Apple Watch transcrie toate conversațiile&quot;},{&quot;start&quot;:&quot;01:01:48.000 &quot;,&quot;title&quot;:&quot;Outro&quot;}]}}
+&lt;/script&gt;
+
+&lt;script class=&quot;podigee-podcast-player&quot; data-configuration=&quot;playerConfiguration&quot; src=&quot;https://cowsay.show/podigee-player/javascripts/podigee-podcast-player.js&quot;&gt;
+&lt;/script&gt;
+
+&lt;p&gt;Urmăriți episodul pe &lt;a href=&quot;https://www.youtube.com/watch?v=xw_dwY3yVuY&quot;&gt;YouTube&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-&quot;&gt;Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.&lt;/h3&gt;
+
+&lt;p&gt;Ne găsiți pe &lt;a href=&quot;https://discord.gg/UaNer3K&quot;&gt;Discord&lt;/a&gt;, &lt;a href=&quot;https://www.facebook.com/cowsayshow&quot;&gt;Facebook&lt;/a&gt;, &lt;a href=&quot;https://youtube.com/@cowsay&quot;&gt;Youtube&lt;/a&gt;.&lt;br /&gt;
+Abonați-vă la &lt;a href=&quot;https://calendar.google.com/calendar/u/0cid=YTQ1NnUyNjRjNmlyMzFqcXIzZTQ2bHBrN2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&quot;&gt;calendar&lt;/a&gt; să nu ratați live-urile.&lt;br /&gt;
+De asemenea apreciem susținerea voastră pe &lt;a href=&quot;https://www.patreon.com/cowsay&quot;&gt;Patreon&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;temele-săptămânii&quot;&gt;Temele săptămânii&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Panica post-quantum prăbușește Bitcoin-ul (&lt;a href=&quot;https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html&quot;&gt;link1&lt;/a&gt;, &lt;a href=&quot;https://news.ycombinator.com/item?id=50736464&quot;&gt;link2&lt;/a&gt;, &lt;a href=&quot;https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2&quot;&gt;link3&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;Jensen Huang audiat în Congres (&lt;a href=&quot;https://x.com/esrtweet&quot;&gt;link1&lt;/a&gt;, &lt;a href=&quot;https://www.techmeme.com/261207/p39#a261207p39&quot;&gt;link2&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;Distilarea chineză expune secrete de stat&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://shopify.engineering/rust&quot;&gt;Shopify rescrie Rails în Rust&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Taylor Otwell rescrie Laravel în Rust&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/&quot;&gt;Amazon lansează model open-weight&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Agentul Muse de la Meta în UE&lt;/li&gt;
+  &lt;li&gt;Claude Personal Finance conectat la bancă&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/&quot;&gt;Apple Watch transcrie toate conversațiile&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;temele-ascultătorilor&quot;&gt;Temele ascultătorilor&lt;/h3&gt;
+&lt;p&gt;Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - &lt;a href=&quot;https://discord.gg/GAYUppJUVX&quot;&gt;https://discord.gg/GAYUppJUVX&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;stand-with-ukraine-&quot;&gt;Stand with Ukraine 🇺🇦&lt;/h3&gt;
+&lt;p&gt;Cowsay nu poate sta deoparte și noi am gătit o pagină specială - &lt;a href=&quot;https://cowsay.show/standwithukraine&quot;&gt;https://cowsay.show/standwithukraine&lt;/a&gt; unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.&lt;/p&gt;
+
+&lt;h3 id=&quot;patreon&quot;&gt;Patreon&lt;/h3&gt;
+&lt;p&gt;Acum avem și noi &lt;del&gt;Onlyfans&lt;/del&gt; &lt;strong&gt;Patreon&lt;/strong&gt; Aici - &lt;a href=&quot;https://www.patreon.com/cowsay&quot;&gt;https://www.patreon.com/cowsay&lt;/a&gt; puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.&lt;/p&gt;
+</content>
+      
+        
+          <link rel="enclosure" 
+                type="audio/mpeg" 
+                length="61527189" 
+                href="https://episodes.cowsay.show/cow176.mp3"/> 
+        
+      
+      
+    </entry>
   
     <entry>
       <title>Live 175: Anthropic broke encryption?, OpenAI strikes back, Claude Saboteur</title>

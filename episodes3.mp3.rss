@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Tue, 01 Dec 2026 13:21:12 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:33:19 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,81 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>Live #136: Claude 3.7 Sonnet, Sweatshop AI, UK 1:0 Apple</title>
+            <link>https://cowsay.show/2025/02/27/136.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/136"/>
+            <comments>https://cowsay.show/2025/02/27/136.html#disqus_thread</comments>
+            <pubDate>Thu, 27 Feb 2025 00:00:00 -0800</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2025/02/27/136.html</guid>
+            <description><![CDATA[
+
+<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li><a href="https://www.wired.com/story/microsoft-just-claimed-a-quantum-breakthrough-a-quantum-physicist-explains-what-it-means/;https://trello.com/1/cards/67bf41c6af36995430ea2913/attachments/67c07d184969d2ba55b1358e/download/comment.txt">Majorana 1</a></li>
+  <li><a href="https://uk.finance.yahoo.com/news/microsoft-ceo-admits-ai-generating-123059075.html">Microsoft CEO and AI</a></li>
+  <li><a href="https://www.anthropic.com/news/claude-3-7-sonnet">Claude 3.7 Sonnet &amp; Code</a></li>
+  <li><a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_25_467">AI Investment in EU</a></li>
+  <li><a href="https://www.theverge.com/news/619755/amazon-alexa-ai-upgrade-artificial-intelligence-smart-assistant">Amazon announces AI-powered Alexa Plus</a></li>
+  <li><a href="https://trello.com/1/cards/67c02bbbeea6d651394c5e88/attachments/67c02be7e2aeb085912db991/download/Research_shows_AI_will_try_to_cheat_if_it_realizes_it_is_about_to_lose___TechSpot.pdf;https://www.techspot.com/news/106858-research-shows-ai-cheat-if-realizes-about-lose.html;https://time.com/7259395/ai-chess-cheating-palisade-research/">AI will try to cheat if it realizes it is about to lose</a></li>
+  <li><a href="https://www.emergent-misalignment.com/">Emergent misalignment</a></li>
+  <li><a href="https://www.404media.co/email/b7eb2339-2ea1-4a37-96cc-a360494c214c/;https://techcrunch.com/2025/02/25/y-combinator-deletes-posts-after-a-startups-demo-goes-viral/;https://hachyderm.io/@YvanDaSilva/114063748264591929">Sweatshop AI</a></li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[
+
+<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li><a href="https://www.wired.com/story/microsoft-just-claimed-a-quantum-breakthrough-a-quantum-physicist-explains-what-it-means/;https://trello.com/1/cards/67bf41c6af36995430ea2913/attachments/67c07d184969d2ba55b1358e/download/comment.txt">Majorana 1</a></li>
+  <li><a href="https://uk.finance.yahoo.com/news/microsoft-ceo-admits-ai-generating-123059075.html">Microsoft CEO and AI</a></li>
+  <li><a href="https://www.anthropic.com/news/claude-3-7-sonnet">Claude 3.7 Sonnet &amp; Code</a></li>
+  <li><a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_25_467">AI Investment in EU</a></li>
+  <li><a href="https://www.theverge.com/news/619755/amazon-alexa-ai-upgrade-artificial-intelligence-smart-assistant">Amazon announces AI-powered Alexa Plus</a></li>
+  <li><a href="https://trello.com/1/cards/67c02bbbeea6d651394c5e88/attachments/67c02be7e2aeb085912db991/download/Research_shows_AI_will_try_to_cheat_if_it_realizes_it_is_about_to_lose___TechSpot.pdf;https://www.techspot.com/news/106858-research-shows-ai-cheat-if-realizes-about-lose.html;https://time.com/7259395/ai-chess-cheating-palisade-research/">AI will try to cheat if it realizes it is about to lose</a></li>
+  <li><a href="https://www.emergent-misalignment.com/">Emergent misalignment</a></li>
+  <li><a href="https://www.404media.co/email/b7eb2339-2ea1-4a37-96cc-a360494c214c/;https://techcrunch.com/2025/02/25/y-combinator-deletes-posts-after-a-startups-demo-goes-viral/;https://hachyderm.io/@YvanDaSilva/114063748264591929">Sweatshop AI</a></li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow136.mp3" 
+                         length="64905978" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>1:05:54</itunes:duration>
+            </item><item>
             <title>Live #135: Middle east LLM, Majorana și cum AI afectează gândirea critică</title>
             <link>https://cowsay.show/2025/02/20/135.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/135"/>
@@ -1568,88 +1643,5 @@ De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon"
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>no</itunes:explicit>
             <itunes:duration>00:57:23</itunes:duration>
-            </item><item>
-            <title>#116 Apple vs Patreon, Stackoverflow survey, AI products spooky</title>
-            <link>https://cowsay.show/2024/08/15/116.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/116"/>
-            <comments>https://cowsay.show/2024/08/15/116.html#disqus_thread</comments>
-            <pubDate>Thu, 15 Aug 2024 00:00:00 -0700</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2024/08/15/116.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
-
-<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
-Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
-De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
-
-<h3 id="temele-săptămânii">Temele săptămânii</h3>
-<ul>
-  <li><a href="https://news.patreon.com/articles/understanding-apple-requirements-for-patreon">Apple va cere de la patroni 30%</a></li>
-  <li><a href="https://9to5google.com/2024/08/13/pixel-9-pro-and-pro-xl/">New Pixels</a></li>
-  <li><a href="https://survey.stackoverflow.co/2024/">Stackoverflow survey 2024</a></li>
-  <li><a href="https://fortune.com/2024/08/12/ai-products-artificial-intelligence-genai-drscaring-away-customers-management-journal-study/#">Oamenii se tem de produse cu AI</a></li>
-  <li><a href="https://www.theverge.com/2024/8/11/24218134/waymo-parking-lot-livestream-honking-4am-san-francisco">Beep! Boop! Eu ies din parcare</a></li>
-  <li><a href="https://www.theverge.com/2024/8/14/24220212/national-public-data-breach-social-security-3-billion">Scurgere stranie de date a 3 MILIARDE oameni</a></li>
-  <li><a href="https://x.com/vxunderground/status/1822137754374836732?s=12&amp;t=2CnOJYyAmisuV5rtdbxaLA">Defcon drama</a></li>
-</ul>
-
-<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
-<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="patreon">Patreon</h3>
-<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
-
-<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
-Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
-De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
-
-<h3 id="temele-săptămânii">Temele săptămânii</h3>
-<ul>
-  <li><a href="https://news.patreon.com/articles/understanding-apple-requirements-for-patreon">Apple va cere de la patroni 30%</a></li>
-  <li><a href="https://9to5google.com/2024/08/13/pixel-9-pro-and-pro-xl/">New Pixels</a></li>
-  <li><a href="https://survey.stackoverflow.co/2024/">Stackoverflow survey 2024</a></li>
-  <li><a href="https://fortune.com/2024/08/12/ai-products-artificial-intelligence-genai-drscaring-away-customers-management-journal-study/#">Oamenii se tem de produse cu AI</a></li>
-  <li><a href="https://www.theverge.com/2024/8/11/24218134/waymo-parking-lot-livestream-honking-4am-san-francisco">Beep! Boop! Eu ies din parcare</a></li>
-  <li><a href="https://www.theverge.com/2024/8/14/24220212/national-public-data-breach-social-security-3-billion">Scurgere stranie de date a 3 MILIARDE oameni</a></li>
-  <li><a href="https://x.com/vxunderground/status/1822137754374836732?s=12&amp;t=2CnOJYyAmisuV5rtdbxaLA">Defcon drama</a></li>
-</ul>
-
-<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
-<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="patreon">Patreon</h3>
-<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow116.mp3" 
-                         length="65463214" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>1:03:49</itunes:duration>
             </item></channel>
 </rss>

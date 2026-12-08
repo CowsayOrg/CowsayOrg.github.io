@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Tue, 01 Dec 2026 13:21:12 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:33:19 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,81 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#76 Despre suferințile 😣 siliconului...</title>
+            <link>https://cowsay.show/2023/01/19/76.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/76"/>
+            <comments>https://cowsay.show/2023/01/19/76.html#disqus_thread</comments>
+            <pubDate>Thu, 19 Jan 2023 00:00:00 -0800</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2023/01/19/76.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://www.apple.com/mac-mini/">Mac-uri noi, mai scumpe și mai ieftine</a></li>
+  <li><a href="https://arstechnica.com/gadgets/2023/01/new-sony-walkman-music-players-feature-stunning-good-looks-android-12/">Sony Walkman</a></li>
+  <li><a href="https://www.wsj.com/video/series/news-explainers/elon-musks-tesla-tweets-trial-what-to-know/F2050DB1-EEB9-4489-9636-9569FD6F1C38?mod=e2fb&amp;fbclid=IwAR0oMZS3QF_UCBDBSc-c9LiaoIJQWUjlblwFpcCVY-98gnj8n7HFj2v_NfE">Boomerang Twits pentru Musk</a></li>
+  <li><a href="https://gizmodo.com/cnet-chatgpt-ai-articles-publish-for-months-1849976921">CNET deja folosește ChatGPT pentru articole</a></li>
+  <li><a href="https://techcrunch.com/2023/01/17/that-microsoft-deal-isnt-exclusive-video-is-coming-and-more-from-openai-ceo-sam-altman/?tpcc=tcplusfacebook&amp;fbclid=IwAR31Z_g6vRwcN3pevo8kF1tcGnuKzdQnu4Y5P_AmoYCnuOUS4Vlb8EdCAyo&amp;guccounter=1&amp;guce_referrer=aHR0cHM6Ly9sLmZhY2Vib29rLmNvbS8&amp;guce_referrer_sig=AQAAAGZcI7Xx0NEagqWlLa2me8xsRqAYCWO063xUajUsiA9VjZEIau3Cdv8nCaGJZUpvNJVeSFpqtoDsBSglasqXK_3m-FeBlDi8OBhR285x_O3i07TqDzr1MNclhIqInSWv49AiXDIMUxZZw0FkBocDAt8DNoClOeM5iTuA37lBzTz6">Altman despre GPT 4</a></li>
+  <li><a href="https://www.theredhandfiles.com/chat-gpt-what-do-you-think/">Nick Cave zice că el suferă mai mult ca AI</a></li>
+  <li><a href="https://www.theverge.com/2023/1/17/23558516/ai-art-copyright-stable-diffusion-getty-images-lawsuit">Getty Images vs Stable Diffusion</a></li>
+  <li><a href="https://www.theverge.com/2023/1/18/23560375/twitter-auction-company-assets-headquarters-bird-statue-coffee-machines">Bunuri din oficiu Twitter din San Francisco la vânzare</a></li>
+  <li><a href="https://techcrunch.com/2023/01/18/microsoft-announces-10000-job-cuts-nearly-5-of-its-workforce/">Microsoft dă afară 10k oameni</a></li>
+  <li><a href="https://techcrunch.com/2023/01/18/boston-dynamics-latest-atlas-video-demos-a-robot-that-run-jump-and-now-grab-and-throw-things/?tpcc=tcplusfacebook&amp;fbclid=IwAR0u3Zf5JivoZNtJJ56XVXWCVpthsqGARTDbXdJekWZOH92UZ_lJpG6nY5I&amp;guccounter=1&amp;guce_referrer=aHR0cHM6Ly9sLmZhY2Vib29rLmNvbS8&amp;guce_referrer_sig=AQAAAFrd1VCOA-pHjzsSPRBWa-hkRhJEYDhAvapQmsXbPEcdsCJN_RXbkQFxfXgusdknfDqcPCx48pybndgKY1qOY1PHymm7nrxeVwKqigGYwde3x9JYKid-eIl34qBGbJjnjN2Qz2dHjbZBsP9De8h0tWgPZU-oYJThdq3u5b-OKjJs">Boston Dynamics Atlas acum are mîini capabile</a></li>
+  <li><a href="https://www.theguardian.com/technology/2023/jan/17/free-the-nipple-meta-facebook-instagram">Free the nipples!</a></li>
+</ul>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o <a href="https://cwsy.link/ukraine">pagină specială</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://www.apple.com/mac-mini/">Mac-uri noi, mai scumpe și mai ieftine</a></li>
+  <li><a href="https://arstechnica.com/gadgets/2023/01/new-sony-walkman-music-players-feature-stunning-good-looks-android-12/">Sony Walkman</a></li>
+  <li><a href="https://www.wsj.com/video/series/news-explainers/elon-musks-tesla-tweets-trial-what-to-know/F2050DB1-EEB9-4489-9636-9569FD6F1C38?mod=e2fb&amp;fbclid=IwAR0oMZS3QF_UCBDBSc-c9LiaoIJQWUjlblwFpcCVY-98gnj8n7HFj2v_NfE">Boomerang Twits pentru Musk</a></li>
+  <li><a href="https://gizmodo.com/cnet-chatgpt-ai-articles-publish-for-months-1849976921">CNET deja folosește ChatGPT pentru articole</a></li>
+  <li><a href="https://techcrunch.com/2023/01/17/that-microsoft-deal-isnt-exclusive-video-is-coming-and-more-from-openai-ceo-sam-altman/?tpcc=tcplusfacebook&amp;fbclid=IwAR31Z_g6vRwcN3pevo8kF1tcGnuKzdQnu4Y5P_AmoYCnuOUS4Vlb8EdCAyo&amp;guccounter=1&amp;guce_referrer=aHR0cHM6Ly9sLmZhY2Vib29rLmNvbS8&amp;guce_referrer_sig=AQAAAGZcI7Xx0NEagqWlLa2me8xsRqAYCWO063xUajUsiA9VjZEIau3Cdv8nCaGJZUpvNJVeSFpqtoDsBSglasqXK_3m-FeBlDi8OBhR285x_O3i07TqDzr1MNclhIqInSWv49AiXDIMUxZZw0FkBocDAt8DNoClOeM5iTuA37lBzTz6">Altman despre GPT 4</a></li>
+  <li><a href="https://www.theredhandfiles.com/chat-gpt-what-do-you-think/">Nick Cave zice că el suferă mai mult ca AI</a></li>
+  <li><a href="https://www.theverge.com/2023/1/17/23558516/ai-art-copyright-stable-diffusion-getty-images-lawsuit">Getty Images vs Stable Diffusion</a></li>
+  <li><a href="https://www.theverge.com/2023/1/18/23560375/twitter-auction-company-assets-headquarters-bird-statue-coffee-machines">Bunuri din oficiu Twitter din San Francisco la vânzare</a></li>
+  <li><a href="https://techcrunch.com/2023/01/18/microsoft-announces-10000-job-cuts-nearly-5-of-its-workforce/">Microsoft dă afară 10k oameni</a></li>
+  <li><a href="https://techcrunch.com/2023/01/18/boston-dynamics-latest-atlas-video-demos-a-robot-that-run-jump-and-now-grab-and-throw-things/?tpcc=tcplusfacebook&amp;fbclid=IwAR0u3Zf5JivoZNtJJ56XVXWCVpthsqGARTDbXdJekWZOH92UZ_lJpG6nY5I&amp;guccounter=1&amp;guce_referrer=aHR0cHM6Ly9sLmZhY2Vib29rLmNvbS8&amp;guce_referrer_sig=AQAAAFrd1VCOA-pHjzsSPRBWa-hkRhJEYDhAvapQmsXbPEcdsCJN_RXbkQFxfXgusdknfDqcPCx48pybndgKY1qOY1PHymm7nrxeVwKqigGYwde3x9JYKid-eIl34qBGbJjnjN2Qz2dHjbZBsP9De8h0tWgPZU-oYJThdq3u5b-OKjJs">Boston Dynamics Atlas acum are mîini capabile</a></li>
+  <li><a href="https://www.theguardian.com/technology/2023/jan/17/free-the-nipple-meta-facebook-instagram">Free the nipples!</a></li>
+</ul>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o <a href="https://cwsy.link/ukraine">pagină specială</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow76.mp3" 
+                         length="89184520" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>1:02:45</itunes:duration>
+            </item><item>
             <title>#75 De asta se ocupă alt 💼 departament</title>
             <link>https://cowsay.show/2023/01/12/75.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/75"/>
@@ -1093,76 +1168,6 @@ It is only necessary for hosting remotely.
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>no</itunes:explicit>
             <itunes:duration>0:49:22</itunes:duration>
-            <itunes:image href="https://cowsay.show/img/covers/default.png" />
-              <image>
-                <title></title>
-                <url>https://cowsay.show/img/covers/default.png</url>
-                <link>https://cowsay.show</link>
-              </image></item><item>
-            <title>#57 🦿 Robots' issues</title>
-            <link>https://cowsay.show/2021/10/01/_57-robots_-issues.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_57-robots_-issues"/>
-            <comments>https://cowsay.show/2021/10/01/_57-robots_-issues.html#disqus_thread</comments>
-            <pubDate>Fri, 01 Oct 2021 00:00:00 -0700</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2021/10/01/_57-robots_-issues.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://www.forbes.com/sites/kenrickcai/2021/09/28/elon-musk-responds-to-replacing-jeff-bezos-richest-person-silver-medal/?sh=40f704911cd4">Elon Musk - Pozer</a></li>
-  <li><a href="https://www.vice.com/en/article/93ypp8/leaked-documents-amazon-astro-surveillance-robot-tracking">Amazon Astro</a></li>
-  <li><a href="https://gizmodo.com/spot-has-a-new-gig-as-a-robo-guard-dog-1847702442?fbclid=IwAR25ieV793kY8FKhlYRGKLj5zIqqAsrF2KoqPnJTq7jfyvFrJ9b_Bmsq2Z0">Spot - cîine de securitate</a></li>
-  <li><a href="https://thenextweb.com/news/deepmind-tells-google-no-idea-make-ai-less-toxic?fbclid=IwAR3gTci79tKgbnq9SxZ1KR1CTFfdDrQn_7Ko0veXPMoKO43ddlS_KX4-1aM">AI-ul e toxic, și nimeni nu știe ce de făcut cu asta</a></li>
-  <li><a href="https://arstechnica.com/gadgets/2021/09/google-tells-eu-court-its-the-1-search-query-on-bing/?comments=1">Google tot mai desperat în lupta cu legile antimonopole</a></li>
-  <li><a href="https://shitlassian.com/?fbclid=IwAR25ieV793kY8FKhlYRGKLj5zIqqAsrF2KoqPnJTq7jfyvFrJ9b_Bmsq2Z0">Whatlassian?</a></li>
-</ul>
-
-<h3 id="python-developer-wanted">Python Developer Wanted!</h3>
-<p>Compania StyleMi este în creștere și caută dezvoltători Python (și iOS). StyleMi este un agregator de haine și articole de modă care permite găsirea simplă a produsului dorit cupă multiple criterii și cu ajutorul intrumentelor de personalizare. Mai multe detalii despre oportunitate găsiți <a href="https://bit.ly/3BbA8I5">aici</a> sau la email-ul: dmitri@stylemi.co.</p>
-
-<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
-<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://www.forbes.com/sites/kenrickcai/2021/09/28/elon-musk-responds-to-replacing-jeff-bezos-richest-person-silver-medal/?sh=40f704911cd4">Elon Musk - Pozer</a></li>
-  <li><a href="https://www.vice.com/en/article/93ypp8/leaked-documents-amazon-astro-surveillance-robot-tracking">Amazon Astro</a></li>
-  <li><a href="https://gizmodo.com/spot-has-a-new-gig-as-a-robo-guard-dog-1847702442?fbclid=IwAR25ieV793kY8FKhlYRGKLj5zIqqAsrF2KoqPnJTq7jfyvFrJ9b_Bmsq2Z0">Spot - cîine de securitate</a></li>
-  <li><a href="https://thenextweb.com/news/deepmind-tells-google-no-idea-make-ai-less-toxic?fbclid=IwAR3gTci79tKgbnq9SxZ1KR1CTFfdDrQn_7Ko0veXPMoKO43ddlS_KX4-1aM">AI-ul e toxic, și nimeni nu știe ce de făcut cu asta</a></li>
-  <li><a href="https://arstechnica.com/gadgets/2021/09/google-tells-eu-court-its-the-1-search-query-on-bing/?comments=1">Google tot mai desperat în lupta cu legile antimonopole</a></li>
-  <li><a href="https://shitlassian.com/?fbclid=IwAR25ieV793kY8FKhlYRGKLj5zIqqAsrF2KoqPnJTq7jfyvFrJ9b_Bmsq2Z0">Whatlassian?</a></li>
-</ul>
-
-<h3 id="python-developer-wanted">Python Developer Wanted!</h3>
-<p>Compania StyleMi este în creștere și caută dezvoltători Python (și iOS). StyleMi este un agregator de haine și articole de modă care permite găsirea simplă a produsului dorit cupă multiple criterii și cu ajutorul intrumentelor de personalizare. Mai multe detalii despre oportunitate găsiți <a href="https://bit.ly/3BbA8I5">aici</a> sau la email-ul: dmitri@stylemi.co.</p>
-
-<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
-<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow57.mp3" 
-                         length="64660285" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>01:02:06</itunes:duration>
             <itunes:image href="https://cowsay.show/img/covers/default.png" />
               <image>
                 <title></title>
