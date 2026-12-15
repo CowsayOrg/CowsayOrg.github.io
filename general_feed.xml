@@ -4,13 +4,65 @@
   <title>Cowsay Show</title>
   <link href="https://cowsay.show/general_feed.xml" rel="self"/>
   <link href="https://cowsay.show"/>
-  <updated>2026-12-09T13:46:39-07:00</updated>
+  <updated>2026-12-15T14:15:45-07:00</updated>
   <id>https://cowsay.show/</id>
   <author>
     <name>Cowsay Crew ©</name>
     <email>vlad.drahnea@gmail.com</email>
   </author>
 
+  
+    <entry>
+      <title>Live 177: Open-weight AI wins, Repo iPhone, Nvidia new Enron?</title>
+      <link href="https://cowsay.show/2026/12/15/177.html"/>
+      <updated>2026-12-15T00:00:00-07:00</updated>
+      <id>https://cowsay.show/2026/12/15/177</id>
+      <content type="html">&lt;script&gt;
+  window.playerConfiguration = {&quot;options&quot;:{&quot;theme&quot;:&quot;default&quot;,&quot;startPanel&quot;:&quot;ChapterMarks&quot;},&quot;extensions&quot;:{&quot;ChapterMarks&quot;:{},&quot;EpisodeInfo&quot;:{},&quot;Playlist&quot;:{}},&quot;title&quot;:null,&quot;episode&quot;:{&quot;media&quot;:{&quot;mp3&quot;:&quot;https://episodes.cowsay.show/cow177.mp3&quot;},&quot;coverUrl&quot;:&quot;https://cowsay.show/img/logo-360x360.png&quot;,&quot;title&quot;:&quot;Live 177: Open-weight AI wins, Repo iPhone, Nvidia new Enron?&quot;,&quot;subtitle&quot;:&quot;&quot;,&quot;url&quot;:&quot;https://cowsay.show/2026/12/15/177.html&quot;,&quot;description&quot;:null,&quot;chaptermarks&quot;:[{&quot;start&quot;:&quot;00:00:00.000 &quot;,&quot;title&quot;:&quot;Intro&quot;},{&quot;start&quot;:&quot;00:02:11.130 &quot;,&quot;title&quot;:&quot;Raportul State of AI de la OpenRouter&quot;},{&quot;start&quot;:&quot;00:14:11.770 &quot;,&quot;title&quot;:&quot;Dario Amodei se sfătuiește cu calul&quot;},{&quot;start&quot;:&quot;00:18:25.350 &quot;,&quot;title&quot;:&quot;GPT 6.3 ghicește textul din video&quot;},{&quot;start&quot;:&quot;00:22:24.462 &quot;,&quot;title&quot;:&quot;Nintendo acceptă jocuri generate cu AI&quot;},{&quot;start&quot;:&quot;00:28:18.606 &quot;,&quot;title&quot;:&quot;Apple blochează iPhone-ul pentru rate neplătite&quot;},{&quot;start&quot;:&quot;00:36:07.050 &quot;,&quot;title&quot;:&quot;Microsoft cere angajaților dedicare de 1000%&quot;},{&quot;start&quot;:&quot;00:49:54.342 &quot;,&quot;title&quot;:&quot;NVIDIA a înlocuit Enron în S&amp;P 500&quot;},{&quot;start&quot;:&quot;00:53:22.682 &quot;,&quot;title&quot;:&quot;IBM ascunde incidentul de securitate HashiCorp&quot;},{&quot;start&quot;:&quot;01:01:31.000 &quot;,&quot;title&quot;:&quot;Outro&quot;}]}}
+&lt;/script&gt;
+
+&lt;script class=&quot;podigee-podcast-player&quot; data-configuration=&quot;playerConfiguration&quot; src=&quot;https://cowsay.show/podigee-player/javascripts/podigee-podcast-player.js&quot;&gt;
+&lt;/script&gt;
+
+&lt;p&gt;Urmăriți episodul pe &lt;a href=&quot;https://www.youtube.com/watch?v=BBBoah2Js8A&quot;&gt;YouTube&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-&quot;&gt;Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.&lt;/h3&gt;
+
+&lt;p&gt;Ne găsiți pe &lt;a href=&quot;https://discord.gg/UaNer3K&quot;&gt;Discord&lt;/a&gt;, &lt;a href=&quot;https://www.facebook.com/cowsayshow&quot;&gt;Facebook&lt;/a&gt;, &lt;a href=&quot;https://youtube.com/@cowsay&quot;&gt;Youtube&lt;/a&gt;.&lt;br /&gt;
+Abonați-vă la &lt;a href=&quot;https://calendar.google.com/calendar/u/0cid=YTQ1NnUyNjRjNmlyMzFqcXIzZTQ2bHBrN2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&quot;&gt;calendar&lt;/a&gt; să nu ratați live-urile.&lt;br /&gt;
+De asemenea apreciem susținerea voastră pe &lt;a href=&quot;https://www.patreon.com/cowsay&quot;&gt;Patreon&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;temele-săptămânii&quot;&gt;Temele săptămânii&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://news.cowsay.show/story/2906.html&quot;&gt;Raportul State of AI de la OpenRouter&lt;/a&gt; (&lt;a href=&quot;https://openrouter.ai/state-of-ai/2026&quot;&gt;Openrouter&lt;/a&gt;, &lt;a href=&quot;https://news.ycombinator.com/item?id=50810899&quot;&gt;HackerNews&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;Dario Amodei se sfătuiește cu calul&lt;/li&gt;
+  &lt;li&gt;GPT 6.3 ghicește textul din video&lt;/li&gt;
+  &lt;li&gt;Nintendo acceptă jocuri generate cu AI&lt;/li&gt;
+  &lt;li&gt;Apple blochează iPhone-ul pentru rate neplătite (&lt;a href=&quot;https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/&quot;&gt;9to5Mac&lt;/a&gt;, &lt;a href=&quot;https://news.ycombinator.com/item?id=50818115&quot;&gt;HackerNews&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://news.cowsay.show/story/3605.html&quot;&gt;Microsoft cere angajaților dedicare de 1000%&lt;/a&gt; (&lt;a href=&quot;https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html&quot;&gt;Yahoo&lt;/a&gt;, &lt;a href=&quot;https://lemmy.world/post/55457108&quot;&gt;Lemmy&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/&quot;&gt;NVIDIA a înlocuit Enron în S&amp;amp;P 500&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://news.cowsay.show/story/4612.html&quot;&gt;IBM ascunde incidentul de securitate HashiCorp&lt;/a&gt; (&lt;a href=&quot;https://twitter.com/GergelyOrosz/status/2131474363119800642&quot;&gt;X&lt;/a&gt;, &lt;a href=&quot;https://news.ycombinator.com/item?id=50858627&quot;&gt;HackerNews&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;temele-ascultătorilor&quot;&gt;Temele ascultătorilor&lt;/h3&gt;
+&lt;p&gt;Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - &lt;a href=&quot;https://discord.gg/GAYUppJUVX&quot;&gt;https://discord.gg/GAYUppJUVX&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;stand-with-ukraine-&quot;&gt;Stand with Ukraine 🇺🇦&lt;/h3&gt;
+&lt;p&gt;Cowsay nu poate sta deoparte și noi am gătit o pagină specială - &lt;a href=&quot;https://cowsay.show/standwithukraine&quot;&gt;https://cowsay.show/standwithukraine&lt;/a&gt; unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.&lt;/p&gt;
+
+&lt;h3 id=&quot;patreon&quot;&gt;Patreon&lt;/h3&gt;
+&lt;p&gt;Acum avem și noi &lt;del&gt;Onlyfans&lt;/del&gt; &lt;strong&gt;Patreon&lt;/strong&gt; Aici - &lt;a href=&quot;https://www.patreon.com/cowsay&quot;&gt;https://www.patreon.com/cowsay&lt;/a&gt; puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.&lt;/p&gt;
+</content>
+      
+        
+          <link rel="enclosure" 
+                type="audio/mpeg" 
+                length="65566538" 
+                href="https://episodes.cowsay.show/cow177.mp3"/> 
+        
+      
+      
+    </entry>
   
     <entry>
       <title>Live 176: Post-Quantum Panic, Shopify &amp; Laravel go Rust, Apple Watch hears all</title>

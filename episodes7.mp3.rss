@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Wed, 09 Dec 2026 13:46:39 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:15:45 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,56 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#58 🎱 Facebook</title>
+            <link>https://cowsay.show/2021/11/01/_58-_-facebook.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_58-_-facebook"/>
+            <comments>https://cowsay.show/2021/11/01/_58-_-facebook.html#disqus_thread</comments>
+            <pubDate>Mon, 01 Nov 2021 00:00:00 -0700</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2021/11/01/_58-_-facebook.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<p>Această ediție este totalmente dedicată Facebook. Asculater plăcută!</p>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<p>Această ediție este totalmente dedicată Facebook. Asculater plăcută!</p>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow58.mp3" 
+                         length="49639789" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>0:49:22</itunes:duration>
+            <itunes:image href="https://cowsay.show/img/covers/default.png" />
+              <image>
+                <title></title>
+                <url>https://cowsay.show/img/covers/default.png</url>
+                <link>https://cowsay.show</link>
+              </image></item><item>
             <title>#57 🦿 Robots' issues</title>
             <link>https://cowsay.show/2021/10/01/_57-robots_-issues.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_57-robots_-issues"/>
@@ -1315,70 +1365,6 @@ It is only necessary for hosting remotely.
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:duration>01:04:39</itunes:duration>
-            <itunes:image href="https://cowsay.show/img/covers/default.png" />
-              <image>
-                <title></title>
-                <url>https://cowsay.show/img/covers/default.png</url>
-                <link>https://cowsay.show</link>
-              </image></item><item>
-            <title>#38 Asta era tema lui Vanea 🔄 </title>
-            <link>https://cowsay.show/2021/02/26/_38-asta-era-tema-lui-vanea-_.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_38-asta-era-tema-lui-vanea-_"/>
-            <comments>https://cowsay.show/2021/02/26/_38-asta-era-tema-lui-vanea-_.html#disqus_thread</comments>
-            <pubDate>Fri, 26 Feb 2021 00:00:00 -0800</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2021/02/26/_38-asta-era-tema-lui-vanea-_.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://techcrunch.com/2021/02/18/anthony-levandowski-closes-his-church-of-ai/">Biserica Inteligenței Artificiale se închide</a></li>
-  <li><a href="https://kjzz.org/content/1660988/whistleblowers-software-bug-keeping-hundreds-inmates-arizona-prisons-beyond-release">În Arizona oamenii stau în închisoare mai mult din cauza unui bug</a></li>
-  <li><a href="https://variety.com/2021/digital/news/youtube-supervised-accounts-kid-controls-1234913968/">Youtube penru adolescenți (adica părinții lor)</a></li>
-  <li><a href="https://spectrum.ieee.org/automaton/aerospace/robotic-exploration/nasa-designed-perseverance-helicopter-rover-fly-autonomously-mars">Linux pe Marte</a></li>
-  <li><a href="https://arstechnica.com/gaming/2021/02/valve-gets-dragged-into-apple-and-epics-legal-fight-over-fortnite/">Apple vrea să folosească Valve în lupca cu Epic</a></li>
-  <li><a href="https://blog.mozilla.org/security/2021/02/23/total-cookie-protection/">Firefox acum e mai securizat</a></li>
-  <li><a href="https://hacks.mozilla.org/2021/01/porting-firefox-to-apple-silicon/">Cum a fost portat Firefox pe M1</a></li>
-  <li><a href="https://blog.discord.com/why-discord-is-switching-from-go-to-rust-a190bbca2b1f">Cum Discrod a trecut de pe Go pe Rust</a></li>
-  <li><a href="https://css-tricks.com/mistakes-ive-made-as-an-engineering-manager/">Greșelile unui manager începător</a></li>
-</ul>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://techcrunch.com/2021/02/18/anthony-levandowski-closes-his-church-of-ai/">Biserica Inteligenței Artificiale se închide</a></li>
-  <li><a href="https://kjzz.org/content/1660988/whistleblowers-software-bug-keeping-hundreds-inmates-arizona-prisons-beyond-release">În Arizona oamenii stau în închisoare mai mult din cauza unui bug</a></li>
-  <li><a href="https://variety.com/2021/digital/news/youtube-supervised-accounts-kid-controls-1234913968/">Youtube penru adolescenți (adica părinții lor)</a></li>
-  <li><a href="https://spectrum.ieee.org/automaton/aerospace/robotic-exploration/nasa-designed-perseverance-helicopter-rover-fly-autonomously-mars">Linux pe Marte</a></li>
-  <li><a href="https://arstechnica.com/gaming/2021/02/valve-gets-dragged-into-apple-and-epics-legal-fight-over-fortnite/">Apple vrea să folosească Valve în lupca cu Epic</a></li>
-  <li><a href="https://blog.mozilla.org/security/2021/02/23/total-cookie-protection/">Firefox acum e mai securizat</a></li>
-  <li><a href="https://hacks.mozilla.org/2021/01/porting-firefox-to-apple-silicon/">Cum a fost portat Firefox pe M1</a></li>
-  <li><a href="https://blog.discord.com/why-discord-is-switching-from-go-to-rust-a190bbca2b1f">Cum Discrod a trecut de pe Go pe Rust</a></li>
-  <li><a href="https://css-tricks.com/mistakes-ive-made-as-an-engineering-manager/">Greșelile unui manager începător</a></li>
-</ul>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow38.mp3" 
-                         length="65918605" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>yes</itunes:explicit>
-            <itunes:duration>01:06:48</itunes:duration>
             <itunes:image href="https://cowsay.show/img/covers/default.png" />
               <image>
                 <title></title>

@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Wed, 09 Dec 2026 13:46:39 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:15:45 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,99 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#97 📟 Unix GPT OS (in 2D)</title>
+            <link>https://cowsay.show/2023/08/24/97.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/97"/>
+            <comments>https://cowsay.show/2023/08/24/97.html#disqus_thread</comments>
+            <pubDate>Thu, 24 Aug 2023 00:00:00 -0700</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2023/08/24/97.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h3 id="live-ul-săptămânal-cowsay-show-ne-bucurăm-să-vă-vedem-cu-noi-">Live-ul săptămânal Cowsay Show. Ne bucurăm să vă vedem cu noi 🤗</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h4 id="bingo-acest-sezon-jucăm-bingo">BINGO! Acest sezon jucăm <a href="https://cwsy.link/bingo">BINGO!</a></h4>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li>Bingo s-a terminat(pentru acest sezon). Postați bilețelele voastre în <a href="https://cwsy.link/discord">Discord-&gt;General</a></li>
+  <li><a href="https://www.bleepingcomputer.com/news/security/winrar-zero-day-exploited-since-april-to-hack-trading-accounts/">Crypto iar cade, și o cauză ar putea fi acest WinRAR exploit</a></li>
+  <li>(Tanya) <a href="https://news.mit.edu/2023/mit-researchers-combine-deep-learning-physics-fix-motion-corrupted-MRI-scans-0817">AI acum poate restabili imaginile MRI corupte</a></li>
+  <li><a href="https://www.nytimes.com/2023/08/23/health/ai-stroke-speech-neuroscience.html">Încă AI i-a dat voce unei femei paralizate</a></li>
+  <li><a href="https://www.wired.com/story/ai-adversarial-attacks/#intcid=_wired-verso-hp-trending_8c14dcbe-f0b4-4375-aad9-9cf9895502d2_popular4-1">Niște Unix comenzi pentru a induce GPTurile în eroare</a></li>
+  <li><a href="https://gizmodo.com/meta-releases-seamlessm4t-translation-ai-text-speech-1850761868">Meta AI, sau un fel de Facebook Translate</a></li>
+  <li><a href="https://arstechnica.com/gadgets/2023/08/project-moohan-is-google-and-samsungs-inevitable-apple-vision-pro-clone/">Google Moohan. Da-da, asta-i un nou VR accesoriu</a></li>
+  <li><a href="https://nltimes.nl/2023/08/11/amsterdam-use-noise-cameras-loud-cars">În Amsterdam testează camere rutiere pentru zgomot</a></li>
+  <li><a href="https://www.theverge.com/2023/8/22/23841167/microsoft-excel-python-integration-support">Python în Microsoft Excel. Avem întrebări</a></li>
+  <li><a href="https://blog.google/products/search/google-search-generative-ai-learning-features/">Google SGE “while browsing”</a></li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h3 id="live-ul-săptămânal-cowsay-show-ne-bucurăm-să-vă-vedem-cu-noi-">Live-ul săptămânal Cowsay Show. Ne bucurăm să vă vedem cu noi 🤗</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h4 id="bingo-acest-sezon-jucăm-bingo">BINGO! Acest sezon jucăm <a href="https://cwsy.link/bingo">BINGO!</a></h4>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li>Bingo s-a terminat(pentru acest sezon). Postați bilețelele voastre în <a href="https://cwsy.link/discord">Discord-&gt;General</a></li>
+  <li><a href="https://www.bleepingcomputer.com/news/security/winrar-zero-day-exploited-since-april-to-hack-trading-accounts/">Crypto iar cade, și o cauză ar putea fi acest WinRAR exploit</a></li>
+  <li>(Tanya) <a href="https://news.mit.edu/2023/mit-researchers-combine-deep-learning-physics-fix-motion-corrupted-MRI-scans-0817">AI acum poate restabili imaginile MRI corupte</a></li>
+  <li><a href="https://www.nytimes.com/2023/08/23/health/ai-stroke-speech-neuroscience.html">Încă AI i-a dat voce unei femei paralizate</a></li>
+  <li><a href="https://www.wired.com/story/ai-adversarial-attacks/#intcid=_wired-verso-hp-trending_8c14dcbe-f0b4-4375-aad9-9cf9895502d2_popular4-1">Niște Unix comenzi pentru a induce GPTurile în eroare</a></li>
+  <li><a href="https://gizmodo.com/meta-releases-seamlessm4t-translation-ai-text-speech-1850761868">Meta AI, sau un fel de Facebook Translate</a></li>
+  <li><a href="https://arstechnica.com/gadgets/2023/08/project-moohan-is-google-and-samsungs-inevitable-apple-vision-pro-clone/">Google Moohan. Da-da, asta-i un nou VR accesoriu</a></li>
+  <li><a href="https://nltimes.nl/2023/08/11/amsterdam-use-noise-cameras-loud-cars">În Amsterdam testează camere rutiere pentru zgomot</a></li>
+  <li><a href="https://www.theverge.com/2023/8/22/23841167/microsoft-excel-python-integration-support">Python în Microsoft Excel. Avem întrebări</a></li>
+  <li><a href="https://blog.google/products/search/google-search-generative-ai-learning-features/">Google SGE “while browsing”</a></li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow97.mp3" 
+                         length="69785734" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>1:01:40</itunes:duration>
+            </item><item>
             <title>#96 🎪 Boșii remote-urilor noastre</title>
             <link>https://cowsay.show/2023/08/17/96.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/96"/>
@@ -1536,78 +1629,5 @@ It is only necessary for hosting remotely.
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>no</itunes:explicit>
             <itunes:duration>1:01:24</itunes:duration>
-            </item><item>
-            <title>#77 6% 🪄</title>
-            <link>https://cowsay.show/2023/01/26/77.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/77"/>
-            <comments>https://cowsay.show/2023/01/26/77.html#disqus_thread</comments>
-            <pubDate>Thu, 26 Jan 2023 00:00:00 -0800</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2023/01/26/77.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://www.reuters.com/technology/spotify-trim-6-workforce-2023-01-23/">Spotify dă afară 6%</a></li>
-  <li><a href="https://blog.google/inside-google/message-ceo/january-update/">Google dă afară 6%</a></li>
-  <li><a href="https://twitter.com/gergelyorosz/status/1616542572456955923?s=12&amp;t=MCrp18bWIn_VsmYnVBq2kw">Unii au lucrat la Google 16 ani, Karl!</a></li>
-  <li><a href="https://arstechnica.com/gadgets/2023/01/big-layoffs-at-googles-fuchsia-os-call-the-projects-future-into-question/">Fucshia a avut de suferit mult</a></li>
-  <li><a href="https://twitter.com/GergelyOrosz/status/1618215471819685888">PagerDuty dă afară 6%, cu ajutorul ChatGPT</a></li>
-  <li><a href="https://dlnews.com/articles/coinbase-chief-product-officer-surojit-chatterjee-gets-105-million-payday">CoinBase CPO pleacă, cu $105M compensare</a></li>
-  <li><a href="https://twitter.com/goodside/status/1617140756321546244">O nouă profesie în noua realitate</a></li>
-  <li><a href="https://news.ycombinator.com/item?id=34525936">40 GB Yandex code a fost scurs în rețea</a></li>
-  <li><a href="https://www.theverge.com/2023/1/24/23569109/goto-hack-lastpass-breach-encrypted-backups-key">Ultima spargere LastPass nu e de glumă</a></li>
-  <li><a href="https://www.theverge.com/2023/1/24/23569127/google-advertising-monopoly-antitrust-lawsuit-federal-government">United States(8) vs Google</a></li>
-</ul>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o <a href="https://cwsy.link/ukraine">pagină specială</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
-<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://www.reuters.com/technology/spotify-trim-6-workforce-2023-01-23/">Spotify dă afară 6%</a></li>
-  <li><a href="https://blog.google/inside-google/message-ceo/january-update/">Google dă afară 6%</a></li>
-  <li><a href="https://twitter.com/gergelyorosz/status/1616542572456955923?s=12&amp;t=MCrp18bWIn_VsmYnVBq2kw">Unii au lucrat la Google 16 ani, Karl!</a></li>
-  <li><a href="https://arstechnica.com/gadgets/2023/01/big-layoffs-at-googles-fuchsia-os-call-the-projects-future-into-question/">Fucshia a avut de suferit mult</a></li>
-  <li><a href="https://twitter.com/GergelyOrosz/status/1618215471819685888">PagerDuty dă afară 6%, cu ajutorul ChatGPT</a></li>
-  <li><a href="https://dlnews.com/articles/coinbase-chief-product-officer-surojit-chatterjee-gets-105-million-payday">CoinBase CPO pleacă, cu $105M compensare</a></li>
-  <li><a href="https://twitter.com/goodside/status/1617140756321546244">O nouă profesie în noua realitate</a></li>
-  <li><a href="https://news.ycombinator.com/item?id=34525936">40 GB Yandex code a fost scurs în rețea</a></li>
-  <li><a href="https://www.theverge.com/2023/1/24/23569109/goto-hack-lastpass-breach-encrypted-backups-key">Ultima spargere LastPass nu e de glumă</a></li>
-  <li><a href="https://www.theverge.com/2023/1/24/23569127/google-advertising-monopoly-antitrust-lawsuit-federal-government">United States(8) vs Google</a></li>
-</ul>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o <a href="https://cwsy.link/ukraine">pagină specială</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
-<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow77.mp3" 
-                         length="92317736" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>1:05:20</itunes:duration>
             </item></channel>
 </rss>

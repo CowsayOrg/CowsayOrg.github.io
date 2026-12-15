@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Wed, 09 Dec 2026 13:46:39 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:15:45 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,79 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#77 6% 🪄</title>
+            <link>https://cowsay.show/2023/01/26/77.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/77"/>
+            <comments>https://cowsay.show/2023/01/26/77.html#disqus_thread</comments>
+            <pubDate>Thu, 26 Jan 2023 00:00:00 -0800</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2023/01/26/77.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://www.reuters.com/technology/spotify-trim-6-workforce-2023-01-23/">Spotify dă afară 6%</a></li>
+  <li><a href="https://blog.google/inside-google/message-ceo/january-update/">Google dă afară 6%</a></li>
+  <li><a href="https://twitter.com/gergelyorosz/status/1616542572456955923?s=12&amp;t=MCrp18bWIn_VsmYnVBq2kw">Unii au lucrat la Google 16 ani, Karl!</a></li>
+  <li><a href="https://arstechnica.com/gadgets/2023/01/big-layoffs-at-googles-fuchsia-os-call-the-projects-future-into-question/">Fucshia a avut de suferit mult</a></li>
+  <li><a href="https://twitter.com/GergelyOrosz/status/1618215471819685888">PagerDuty dă afară 6%, cu ajutorul ChatGPT</a></li>
+  <li><a href="https://dlnews.com/articles/coinbase-chief-product-officer-surojit-chatterjee-gets-105-million-payday">CoinBase CPO pleacă, cu $105M compensare</a></li>
+  <li><a href="https://twitter.com/goodside/status/1617140756321546244">O nouă profesie în noua realitate</a></li>
+  <li><a href="https://news.ycombinator.com/item?id=34525936">40 GB Yandex code a fost scurs în rețea</a></li>
+  <li><a href="https://www.theverge.com/2023/1/24/23569109/goto-hack-lastpass-breach-encrypted-backups-key">Ultima spargere LastPass nu e de glumă</a></li>
+  <li><a href="https://www.theverge.com/2023/1/24/23569127/google-advertising-monopoly-antitrust-lawsuit-federal-government">United States(8) vs Google</a></li>
+</ul>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o <a href="https://cwsy.link/ukraine">pagină specială</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://www.reuters.com/technology/spotify-trim-6-workforce-2023-01-23/">Spotify dă afară 6%</a></li>
+  <li><a href="https://blog.google/inside-google/message-ceo/january-update/">Google dă afară 6%</a></li>
+  <li><a href="https://twitter.com/gergelyorosz/status/1616542572456955923?s=12&amp;t=MCrp18bWIn_VsmYnVBq2kw">Unii au lucrat la Google 16 ani, Karl!</a></li>
+  <li><a href="https://arstechnica.com/gadgets/2023/01/big-layoffs-at-googles-fuchsia-os-call-the-projects-future-into-question/">Fucshia a avut de suferit mult</a></li>
+  <li><a href="https://twitter.com/GergelyOrosz/status/1618215471819685888">PagerDuty dă afară 6%, cu ajutorul ChatGPT</a></li>
+  <li><a href="https://dlnews.com/articles/coinbase-chief-product-officer-surojit-chatterjee-gets-105-million-payday">CoinBase CPO pleacă, cu $105M compensare</a></li>
+  <li><a href="https://twitter.com/goodside/status/1617140756321546244">O nouă profesie în noua realitate</a></li>
+  <li><a href="https://news.ycombinator.com/item?id=34525936">40 GB Yandex code a fost scurs în rețea</a></li>
+  <li><a href="https://www.theverge.com/2023/1/24/23569109/goto-hack-lastpass-breach-encrypted-backups-key">Ultima spargere LastPass nu e de glumă</a></li>
+  <li><a href="https://www.theverge.com/2023/1/24/23569127/google-advertising-monopoly-antitrust-lawsuit-federal-government">United States(8) vs Google</a></li>
+</ul>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o <a href="https://cwsy.link/ukraine">pagină specială</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow77.mp3" 
+                         length="92317736" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>1:05:20</itunes:duration>
+            </item><item>
             <title>#76 Despre suferințile 😣 siliconului...</title>
             <link>https://cowsay.show/2023/01/19/76.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/76"/>
@@ -1118,56 +1191,6 @@ It is only necessary for hosting remotely.
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>no</itunes:explicit>
             <itunes:duration>1:04:29</itunes:duration>
-            <itunes:image href="https://cowsay.show/img/covers/default.png" />
-              <image>
-                <title></title>
-                <url>https://cowsay.show/img/covers/default.png</url>
-                <link>https://cowsay.show</link>
-              </image></item><item>
-            <title>#58 🎱 Facebook</title>
-            <link>https://cowsay.show/2021/11/01/_58-_-facebook.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_58-_-facebook"/>
-            <comments>https://cowsay.show/2021/11/01/_58-_-facebook.html#disqus_thread</comments>
-            <pubDate>Mon, 01 Nov 2021 00:00:00 -0700</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2021/11/01/_58-_-facebook.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<p>Această ediție este totalmente dedicată Facebook. Asculater plăcută!</p>
-
-<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
-<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<p>Această ediție este totalmente dedicată Facebook. Asculater plăcută!</p>
-
-<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
-<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow58.mp3" 
-                         length="49639789" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>0:49:22</itunes:duration>
             <itunes:image href="https://cowsay.show/img/covers/default.png" />
               <image>
                 <title></title>

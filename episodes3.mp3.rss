@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Wed, 09 Dec 2026 13:46:39 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:15:45 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,79 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>Live #137: Mozilla drama, Macbook Air/Mac Studio/iPad, Apple 1:1 UK</title>
+            <link>https://cowsay.show/2025/03/06/137.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/137"/>
+            <comments>https://cowsay.show/2025/03/06/137.html#disqus_thread</comments>
+            <pubDate>Thu, 06 Mar 2025 00:00:00 -0800</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2025/03/06/137.html</guid>
+            <description><![CDATA[
+
+<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li><a href="https://x.com/carrynointerest/status/1895629239543804017">Haha ai leetcoder</a></li>
+  <li><a href="https://techxplore.com/news/2024-12-ai-adjust-personality-likable.html">All AI needs is a little love</a></li>
+  <li><a href="https://techcrunch.com/2025/03/03/mozilla-rewrites-firefoxs-terms-of-use-after-user-backlash/">[Sergiu] Mozilla rewrites Firefox’s Terms of Use after user backlash</a></li>
+  <li><a href="https://www.theregister.com/2025/03/05/apple_reportedly_ipt_complaint/">Apple sues UK</a></li>
+  <li><a href="https://www.theverge.com/good-deals/624782/apple-m4-macbook-air-mac-studio-preorder-how-to-buy-price-release-date">Macbook Air</a></li>
+  <li><a href="https://www.entrepreneur.com/business-news/google-cofounder-sergey-brin-leaked-memo-60-hour-workweeks/487837">60 hour work week</a></li>
+  <li><a href="https://edition.cnn.com/2025/02/28/tech/skype-microsoft-shutdown/index.html">Good bye skype</a></li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[
+
+<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li><a href="https://x.com/carrynointerest/status/1895629239543804017">Haha ai leetcoder</a></li>
+  <li><a href="https://techxplore.com/news/2024-12-ai-adjust-personality-likable.html">All AI needs is a little love</a></li>
+  <li><a href="https://techcrunch.com/2025/03/03/mozilla-rewrites-firefoxs-terms-of-use-after-user-backlash/">[Sergiu] Mozilla rewrites Firefox’s Terms of Use after user backlash</a></li>
+  <li><a href="https://www.theregister.com/2025/03/05/apple_reportedly_ipt_complaint/">Apple sues UK</a></li>
+  <li><a href="https://www.theverge.com/good-deals/624782/apple-m4-macbook-air-mac-studio-preorder-how-to-buy-price-release-date">Macbook Air</a></li>
+  <li><a href="https://www.entrepreneur.com/business-news/google-cofounder-sergey-brin-leaked-memo-60-hour-workweeks/487837">60 hour work week</a></li>
+  <li><a href="https://edition.cnn.com/2025/02/28/tech/skype-microsoft-shutdown/index.html">Good bye skype</a></li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow137.mp3" 
+                         length="58013831" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>0:58:46</itunes:duration>
+            </item><item>
             <title>Live #136: Claude 3.7 Sonnet, Sweatshop AI, UK 1:0 Apple</title>
             <link>https://cowsay.show/2025/02/27/136.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/136"/>
@@ -1556,92 +1629,5 @@ De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon"
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>no</itunes:explicit>
             <itunes:duration>01:00:57</itunes:duration>
-            </item><item>
-            <title>#117 ex-Google CEO Eric Schmidt halucinează, AI otrăvește 🍄 oameni și Google va plăti pentru 🗞️ noutăți</title>
-            <link>https://cowsay.show/2024/08/22/117.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/117"/>
-            <comments>https://cowsay.show/2024/08/22/117.html#disqus_thread</comments>
-            <pubDate>Thu, 22 Aug 2024 00:00:00 -0700</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2024/08/22/117.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
-
-<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
-Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
-De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
-
-<h3 id="temele-săptămânii">Temele săptămânii</h3>
-<ul>
-  <li><a href="https://www.theverge.com/2024/8/21/24224084/google-pixel-9-reimagine-ai-photos">Google Reimagine a văzut cam multe</a></li>
-  <li><a href="https://x.com/Procreate/status/1825311104584802470">“I fucking hate generative AI” Procreate CEO</a></li>
-  <li><a href="https://www.theverge.com/2024/8/14/24220658/google-eric-schmidt-stanford-talk-ai-startups-openai">Sfaturi de la Eric Schmidt cum să faci startupuri</a></li>
-  <li><a href="https://www.wsj.com/tech/ai/google-eric-schmidt-ai-remote-work-stanford-f92f4ca5?st=klf0i3ukcs984cy">Sfaturi de la Eric Schmidt cum să faci AI (spoiler, fără remote work)</a></li>
-  <li><a href="https://www.engadget.com/big-tech/google-strikes-a-deal-with-california-lawmakers-to-fund-local-news-000522484.html">Googel va plăti pentru noutăți în California</a></li>
-  <li><a href="https://www.theverge.com/2024/8/14/24220421/sonos-s2-app-relaunch">Sonos, întoarceți aplicația veche. Sonos: nu putem…</a></li>
-  <li><a href="https://old.reddit.com/r/LegalAdviceUK/comments/1etko9h/family_poisoned_after_using_aigenerated_mushroom/">AI otrăvește oameni</a></li>
-  <li><a href="https://www.thelancet.com/journals/landig/article/PIIS2589-7500(23)00050-X/fulltext">AI detectează maladii de ochi</a></li>
-  <li><a href="https://www.smithsonianmag.com/smart-news/new-population-blue-whales-emerges-singing-indian-ocean-180976650/">AI descoperă specii noi de balene</a></li>
-</ul>
-
-<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
-<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="patreon">Patreon</h3>
-<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
-
-<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
-Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
-De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
-
-<h3 id="temele-săptămânii">Temele săptămânii</h3>
-<ul>
-  <li><a href="https://www.theverge.com/2024/8/21/24224084/google-pixel-9-reimagine-ai-photos">Google Reimagine a văzut cam multe</a></li>
-  <li><a href="https://x.com/Procreate/status/1825311104584802470">“I fucking hate generative AI” Procreate CEO</a></li>
-  <li><a href="https://www.theverge.com/2024/8/14/24220658/google-eric-schmidt-stanford-talk-ai-startups-openai">Sfaturi de la Eric Schmidt cum să faci startupuri</a></li>
-  <li><a href="https://www.wsj.com/tech/ai/google-eric-schmidt-ai-remote-work-stanford-f92f4ca5?st=klf0i3ukcs984cy">Sfaturi de la Eric Schmidt cum să faci AI (spoiler, fără remote work)</a></li>
-  <li><a href="https://www.engadget.com/big-tech/google-strikes-a-deal-with-california-lawmakers-to-fund-local-news-000522484.html">Googel va plăti pentru noutăți în California</a></li>
-  <li><a href="https://www.theverge.com/2024/8/14/24220421/sonos-s2-app-relaunch">Sonos, întoarceți aplicația veche. Sonos: nu putem…</a></li>
-  <li><a href="https://old.reddit.com/r/LegalAdviceUK/comments/1etko9h/family_poisoned_after_using_aigenerated_mushroom/">AI otrăvește oameni</a></li>
-  <li><a href="https://www.thelancet.com/journals/landig/article/PIIS2589-7500(23)00050-X/fulltext">AI detectează maladii de ochi</a></li>
-  <li><a href="https://www.smithsonianmag.com/smart-news/new-population-blue-whales-emerges-singing-indian-ocean-180976650/">AI descoperă specii noi de balene</a></li>
-</ul>
-
-<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
-<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="patreon">Patreon</h3>
-<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow117.mp3" 
-                         length="58145885" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>00:57:23</itunes:duration>
             </item></channel>
 </rss>

@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Wed, 09 Dec 2026 13:46:39 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:15:45 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,96 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>Live 157: Cea mai memegenică catastrofă în internet</title>
+            <link>https://cowsay.show/2025/10/23/157.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/157"/>
+            <comments>https://cowsay.show/2025/10/23/157.html#disqus_thread</comments>
+            <pubDate>Thu, 23 Oct 2025 00:00:00 -0700</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2025/10/23/157.html</guid>
+            <description><![CDATA[
+
+<p>Urmăriți episodul pe <a href="https://www.youtube.com/watch?v=3aJlqwB0HG8">YouTube</a></p>
+
+<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li><a href="https://fortune.com/2025/10/22/apple-iphone-air-demand-weak-production-cuts-vs-17-pro/">Apple taie producția iPhone Air</a></li>
+  <li><a href="https://www.cnbc.com/2025/10/22/meta-layoffs-ai.html">Meta concediază 600 de angajați din AI</a></li>
+  <li><a href="https://x.com/alex_prompter/status/1980224548550369376">LLM-urile pot dezvolta brain rot</a></li>
+  <li><a href="https://www.axios.com/2025/10/21/openai-atlas-new-ai-web-browser-release-date">OpenAI lansează browserul ChatGPT Atlas</a></li>
+  <li><a href="https://www.channel4.com/press/news/channel-4-makes-tv-history-britains-first-ai-presenter">Channel 4 cu prezentatoare generată de AI</a></li>
+  <li><a href="https://www.bbc.co.uk/mediacentre/2025/new-ebu-research-ai-assistants-news-content">Asistenții AI distorsionează știrile</a></li>
+  <li><a href="https://www.theverge.com/news/802486/aws-outage-alexa-fortnite-snapchat-offline">Pana majoră AWS din US-EAST-1</a></li>
+  <li><a href="https://quasa.io/media/the-strangest-fallout-from-the-aws-outage-smart-mattresses-go-rogue-and-ruin-sleep-worldwide">Saltelele smart Eight Sleep picate odată cu AWS</a></li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[
+
+<p>Urmăriți episodul pe <a href="https://www.youtube.com/watch?v=3aJlqwB0HG8">YouTube</a></p>
+
+<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
+
+<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
+Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li><a href="https://fortune.com/2025/10/22/apple-iphone-air-demand-weak-production-cuts-vs-17-pro/">Apple taie producția iPhone Air</a></li>
+  <li><a href="https://www.cnbc.com/2025/10/22/meta-layoffs-ai.html">Meta concediază 600 de angajați din AI</a></li>
+  <li><a href="https://x.com/alex_prompter/status/1980224548550369376">LLM-urile pot dezvolta brain rot</a></li>
+  <li><a href="https://www.axios.com/2025/10/21/openai-atlas-new-ai-web-browser-release-date">OpenAI lansează browserul ChatGPT Atlas</a></li>
+  <li><a href="https://www.channel4.com/press/news/channel-4-makes-tv-history-britains-first-ai-presenter">Channel 4 cu prezentatoare generată de AI</a></li>
+  <li><a href="https://www.bbc.co.uk/mediacentre/2025/new-ebu-research-ai-assistants-news-content">Asistenții AI distorsionează știrile</a></li>
+  <li><a href="https://www.theverge.com/news/802486/aws-outage-alexa-fortnite-snapchat-offline">Pana majoră AWS din US-EAST-1</a></li>
+  <li><a href="https://quasa.io/media/the-strangest-fallout-from-the-aws-outage-smart-mattresses-go-rogue-and-ruin-sleep-worldwide">Saltelele smart Eight Sleep picate odată cu AWS</a></li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow157.mp3" 
+                         length="63706435" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>1:04:39</itunes:duration>
+            <psc:chapters version="1.1" xmlns:psc="http://podlove.org/simple-chapters"><psc:chapter start="00:00:00.000" title="Intro" />
+              <psc:chapter start="00:00:59.772" title="Apple taie producția iPhone Air" />
+              <psc:chapter start="00:04:15.372" title="Meta concediază 600 de angajați din AI" />
+              <psc:chapter start="00:12:00.331" title="LLM-urile pot dezvolta brain rot" />
+              <psc:chapter start="00:22:37.452" title="OpenAI lansează browserul ChatGPT Atlas" />
+              <psc:chapter start="00:37:07.971" title="Channel 4 cu prezentatoare generată de AI" />
+              <psc:chapter start="00:41:57.332" title="Asistenții AI distorsionează știrile" />
+              <psc:chapter start="00:45:46.812" title="Pana majoră AWS din US-EAST-1" />
+              <psc:chapter start="00:54:27.000" title="Saltelele smart Eight Sleep picate odată cu AWS" />
+              <psc:chapter start="01:03:24.000" title="Outro" />
+              
+            </psc:chapters></item><item>
             <title>Live 156: EroGPT, Apple M5 and more AI</title>
             <link>https://cowsay.show/2025/10/16/156.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/156"/>
@@ -1459,78 +1549,5 @@ De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon"
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>no</itunes:explicit>
             <itunes:duration>1:02:04</itunes:duration>
-            </item><item>
-            <title>Live #137: Mozilla drama, Macbook Air/Mac Studio/iPad, Apple 1:1 UK</title>
-            <link>https://cowsay.show/2025/03/06/137.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/137"/>
-            <comments>https://cowsay.show/2025/03/06/137.html#disqus_thread</comments>
-            <pubDate>Thu, 06 Mar 2025 00:00:00 -0800</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2025/03/06/137.html</guid>
-            <description><![CDATA[
-
-<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
-
-<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
-Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
-De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
-
-<h3 id="temele-săptămânii">Temele săptămânii</h3>
-<ul>
-  <li><a href="https://x.com/carrynointerest/status/1895629239543804017">Haha ai leetcoder</a></li>
-  <li><a href="https://techxplore.com/news/2024-12-ai-adjust-personality-likable.html">All AI needs is a little love</a></li>
-  <li><a href="https://techcrunch.com/2025/03/03/mozilla-rewrites-firefoxs-terms-of-use-after-user-backlash/">[Sergiu] Mozilla rewrites Firefox’s Terms of Use after user backlash</a></li>
-  <li><a href="https://www.theregister.com/2025/03/05/apple_reportedly_ipt_complaint/">Apple sues UK</a></li>
-  <li><a href="https://www.theverge.com/good-deals/624782/apple-m4-macbook-air-mac-studio-preorder-how-to-buy-price-release-date">Macbook Air</a></li>
-  <li><a href="https://www.entrepreneur.com/business-news/google-cofounder-sergey-brin-leaked-memo-60-hour-workweeks/487837">60 hour work week</a></li>
-  <li><a href="https://edition.cnn.com/2025/02/28/tech/skype-microsoft-shutdown/index.html">Good bye skype</a></li>
-</ul>
-
-<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
-<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="patreon">Patreon</h3>
-<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></description>
-            <content:encoded><![CDATA[
-
-<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
-
-<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
-Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
-De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
-
-<h3 id="temele-săptămânii">Temele săptămânii</h3>
-<ul>
-  <li><a href="https://x.com/carrynointerest/status/1895629239543804017">Haha ai leetcoder</a></li>
-  <li><a href="https://techxplore.com/news/2024-12-ai-adjust-personality-likable.html">All AI needs is a little love</a></li>
-  <li><a href="https://techcrunch.com/2025/03/03/mozilla-rewrites-firefoxs-terms-of-use-after-user-backlash/">[Sergiu] Mozilla rewrites Firefox’s Terms of Use after user backlash</a></li>
-  <li><a href="https://www.theregister.com/2025/03/05/apple_reportedly_ipt_complaint/">Apple sues UK</a></li>
-  <li><a href="https://www.theverge.com/good-deals/624782/apple-m4-macbook-air-mac-studio-preorder-how-to-buy-price-release-date">Macbook Air</a></li>
-  <li><a href="https://www.entrepreneur.com/business-news/google-cofounder-sergey-brin-leaked-memo-60-hour-workweeks/487837">60 hour work week</a></li>
-  <li><a href="https://edition.cnn.com/2025/02/28/tech/skype-microsoft-shutdown/index.html">Good bye skype</a></li>
-</ul>
-
-<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
-<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="patreon">Patreon</h3>
-<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow137.mp3" 
-                         length="58013831" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>0:58:46</itunes:duration>
             </item></channel>
 </rss>
