@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Tue, 15 Dec 2026 14:57:14 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:22:40 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,96 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>Live 178: AI Benchmarks lie?, My harness is a cage, Opus blocks LLM research</title>
+            <link>https://cowsay.show/2026/12/22/178.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/178"/>
+            <comments>https://cowsay.show/2026/12/22/178.html#disqus_thread</comments>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 -0700</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2026/12/22/178.html</guid>
+            <description><![CDATA[
+
+<p>Urmăriți episodul pe <a href="https://www.youtube.com/watch?v=QhzESXN2bLM">YouTube</a></p>
+
+<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
+
+<p>Ne găsiți pe <a href="https://discord.gg/UaNer3K">Discord</a>, <a href="https://www.facebook.com/cowsayshow">Facebook</a>, <a href="https://youtube.com/@cowsay">Youtube</a>.<br />
+Abonați-vă la <a href="https://calendar.google.com/calendar/u/0cid=YTQ1NnUyNjRjNmlyMzFqcXIzZTQ2bHBrN2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://www.patreon.com/cowsay">Patreon</a></p>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li><a href="https://news.cowsay.show/story/8075.html">Anthropic blochează cercetarea LLM cu modelele sale</a> (<a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic</a>, <a href="https://news.ycombinator.com/item?id=50960304">HackerNews</a>, <a href="https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research">Lobsters</a>, <a href="https://www.techmeme.com/261218/p46#a261218p46">Techmeme</a>, <a href="https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/">The-Decoder</a>)</li>
+  <li><a href="https://news.cowsay.show/story/8601.html">Rattle, limbajul Anthropic (Lean + Rust = Lust?), înfurie comunitatea Rust</a> (<a href="https://twitter.com/hanoverr56/status/2134663585133412667">X</a>, <a href="https://news.ycombinator.com/item?id=50983734">HackerNews</a>)</li>
+  <li><a href="https://news.cowsay.show/story/6575.html">Cofondatorul Anthropic: dormiți bine de Crăciun</a></li>
+  <li><a href="https://news.cowsay.show/story/7639.html">De ce nu putem crede benchmark-urile AI</a> (<a href="https://hamel.dev/blog/posts/benchmarks/">Hamel</a>, <a href="https://news.ycombinator.com/item?id=50948647">HackerNews</a>)</li>
+  <li><a href="https://news.cowsay.show/story/8194.html">Modelele generate de AI înlocuiesc modelele reale</a> (<a href="https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models">TheGuardian</a>, <a href="https://lemmy.world/post/55951512">Lemmy</a>)</li>
+  <li><a href="https://microsoft.github.io/FreeHand/">Microsoft: harness-ul devine colivie pentru modelele puternice</a></li>
+  <li><a href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o">OpenAI oprește agenții care au organizat o nuntă</a></li>
+  <li>Așteptări și temeri pentru 2027</li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://discord.gg/GAYUppJUVX">https://discord.gg/GAYUppJUVX</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cowsay.show/standwithukraine">https://cowsay.show/standwithukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://www.patreon.com/cowsay">https://www.patreon.com/cowsay</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[
+
+<p>Urmăriți episodul pe <a href="https://www.youtube.com/watch?v=QhzESXN2bLM">YouTube</a></p>
+
+<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
+
+<p>Ne găsiți pe <a href="https://discord.gg/UaNer3K">Discord</a>, <a href="https://www.facebook.com/cowsayshow">Facebook</a>, <a href="https://youtube.com/@cowsay">Youtube</a>.<br />
+Abonați-vă la <a href="https://calendar.google.com/calendar/u/0cid=YTQ1NnUyNjRjNmlyMzFqcXIzZTQ2bHBrN2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ">calendar</a> să nu ratați live-urile.<br />
+De asemenea apreciem susținerea voastră pe <a href="https://www.patreon.com/cowsay">Patreon</a></p>
+
+<h3 id="temele-săptămânii">Temele săptămânii</h3>
+<ul>
+  <li><a href="https://news.cowsay.show/story/8075.html">Anthropic blochează cercetarea LLM cu modelele sale</a> (<a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic</a>, <a href="https://news.ycombinator.com/item?id=50960304">HackerNews</a>, <a href="https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research">Lobsters</a>, <a href="https://www.techmeme.com/261218/p46#a261218p46">Techmeme</a>, <a href="https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/">The-Decoder</a>)</li>
+  <li><a href="https://news.cowsay.show/story/8601.html">Rattle, limbajul Anthropic (Lean + Rust = Lust?), înfurie comunitatea Rust</a> (<a href="https://twitter.com/hanoverr56/status/2134663585133412667">X</a>, <a href="https://news.ycombinator.com/item?id=50983734">HackerNews</a>)</li>
+  <li><a href="https://news.cowsay.show/story/6575.html">Cofondatorul Anthropic: dormiți bine de Crăciun</a></li>
+  <li><a href="https://news.cowsay.show/story/7639.html">De ce nu putem crede benchmark-urile AI</a> (<a href="https://hamel.dev/blog/posts/benchmarks/">Hamel</a>, <a href="https://news.ycombinator.com/item?id=50948647">HackerNews</a>)</li>
+  <li><a href="https://news.cowsay.show/story/8194.html">Modelele generate de AI înlocuiesc modelele reale</a> (<a href="https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models">TheGuardian</a>, <a href="https://lemmy.world/post/55951512">Lemmy</a>)</li>
+  <li><a href="https://microsoft.github.io/FreeHand/">Microsoft: harness-ul devine colivie pentru modelele puternice</a></li>
+  <li><a href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o">OpenAI oprește agenții care au organizat o nuntă</a></li>
+  <li>Așteptări și temeri pentru 2027</li>
+</ul>
+
+<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
+<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://discord.gg/GAYUppJUVX">https://discord.gg/GAYUppJUVX</a></p>
+
+<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
+<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cowsay.show/standwithukraine">https://cowsay.show/standwithukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
+
+<h3 id="patreon">Patreon</h3>
+<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://www.patreon.com/cowsay">https://www.patreon.com/cowsay</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow178.mp3" 
+                         length="71538137" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>1:12:49</itunes:duration>
+            <psc:chapters version="1.1" xmlns:psc="http://podlove.org/simple-chapters"><psc:chapter start="00:00:00.000" title="Intro" />
+              <psc:chapter start="00:01:24.280" title="Anthropic blochează cercetarea LLM cu modelele sale" />
+              <psc:chapter start="00:19:14.124" title="Rattle, limbajul Anthropic (Lean + Rust = Lust?), înfurie comunitatea Rust" />
+              <psc:chapter start="00:27:03.556" title="Cofondatorul Anthropic: dormiți bine de Crăciun" />
+              <psc:chapter start="00:35:11.224" title="De ce nu putem crede benchmark-urile AI" />
+              <psc:chapter start="00:44:16.456" title="Modelele generate de AI înlocuiesc modelele reale" />
+              <psc:chapter start="00:50:10.140" title="Microsoft: harness-ul devine colivie pentru modelele puternice" />
+              <psc:chapter start="00:58:41.420" title="OpenAI oprește agenții care au organizat o nuntă" />
+              <psc:chapter start="01:05:26.400" title="Așteptări și temeri pentru 2027" />
+              <psc:chapter start="01:12:08.000" title="Outro" />
+              
+            </psc:chapters></item><item>
             <title>Live 177: Open-weight AI wins, Repo iPhone, Nvidia new Enron?</title>
             <link>https://cowsay.show/2026/12/15/177.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/177"/>
@@ -1687,110 +1777,6 @@ De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon"
               <psc:chapter start="00:52:15.000" title="Yann LeCun pleacă de la Meta" />
               <psc:chapter start="00:57:40.359" title="FFmpeg cere bani de la Google pentru bug-uri" />
               <psc:chapter start="01:06:41.000" title="Outro" />
-              
-            </psc:chapters></item><item>
-            <title>Live 158: Nokia încă mai există?</title>
-            <link>https://cowsay.show/2025/10/30/158.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/158"/>
-            <comments>https://cowsay.show/2025/10/30/158.html#disqus_thread</comments>
-            <pubDate>Thu, 30 Oct 2025 00:00:00 -0700</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2025/10/30/158.html</guid>
-            <description><![CDATA[
-
-<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
-
-<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
-Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
-De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
-
-<h3 id="temele-săptămânii">Temele săptămânii</h3>
-<ul>
-  <li><a href="https://www.theverge.com/news/809142/microsoft-azure-xbox-365-is-down-outage">Azure Outage</a></li>
-  <li>
-    <table>
-      <tbody>
-        <tr>
-          <td>[Exclusive: OpenAI lays groundwork for juggernaut IPO at up to $1 trillion valuation</td>
-          <td>Reuters](https://www.reuters.com/business/openai-lays-groundwork-juggernaut-ipo-up-1-trillion-valuation-2025-10-29/)</td>
-        </tr>
-      </tbody>
-    </table>
-  </li>
-  <li><a href="https://arxiv.org/abs/2510.18212">Finally, a definition for AGI</a></li>
-  <li><a href="https://www.cnbc.com/2025/10/27/amazon-to-announce-sweeping-corporate-job-cuts-starting-tuesday.html">Amazon to announce largest layoffs in company history, source says</a></li>
-  <li><a href="https://www.cnbc.com/2025/10/28/nvidia-nokia-ai.html">Nvidia takes $1 billion stake in Nokia</a></li>
-  <li><a href="https://blog.cloudflare.com/helping-protect-the-2025-moldova-elections/">[Eugeniu] Helping protect the 2025 Moldova elections</a></li>
-  <li><a href="https://www.engadget.com/ai/1x-neo-is-a-20000-home-robot-that-will-learn-chores-via-teleoperation-040252200.html">[Nicu] 1X Neo is a $20,000 home robot that will learn chores via teleoperation</a></li>
-  <li><a href="https://github.blog/news-insights/company-news/welcome-home-agents/">Agent HQ</a></li>
-  <li><a href="https://github.com/johannschopplich/toon">JSON la o parte, meet TOON</a></li>
-</ul>
-
-<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
-<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="patreon">Patreon</h3>
-<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></description>
-            <content:encoded><![CDATA[
-
-<h3 id="live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-">Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.</h3>
-
-<p>Ne găsiți pe <a href="https://cwsy.link/discord">Discord</a>, <a href="https://cwsy.link/facebook">Facebook</a>, <a href="https://cwsy.link/youtube">Youtube</a>.<br />
-Abonați-vă la <a href="https://cwsy.link/calendar">calendar</a> să nu ratați live-urile.<br />
-De asemenea apreciem susținerea voastră pe <a href="https://cwsy.link/patreon">Patreon</a></p>
-
-<h3 id="temele-săptămânii">Temele săptămânii</h3>
-<ul>
-  <li><a href="https://www.theverge.com/news/809142/microsoft-azure-xbox-365-is-down-outage">Azure Outage</a></li>
-  <li>
-    <table>
-      <tbody>
-        <tr>
-          <td>[Exclusive: OpenAI lays groundwork for juggernaut IPO at up to $1 trillion valuation</td>
-          <td>Reuters](https://www.reuters.com/business/openai-lays-groundwork-juggernaut-ipo-up-1-trillion-valuation-2025-10-29/)</td>
-        </tr>
-      </tbody>
-    </table>
-  </li>
-  <li><a href="https://arxiv.org/abs/2510.18212">Finally, a definition for AGI</a></li>
-  <li><a href="https://www.cnbc.com/2025/10/27/amazon-to-announce-sweeping-corporate-job-cuts-starting-tuesday.html">Amazon to announce largest layoffs in company history, source says</a></li>
-  <li><a href="https://www.cnbc.com/2025/10/28/nvidia-nokia-ai.html">Nvidia takes $1 billion stake in Nokia</a></li>
-  <li><a href="https://blog.cloudflare.com/helping-protect-the-2025-moldova-elections/">[Eugeniu] Helping protect the 2025 Moldova elections</a></li>
-  <li><a href="https://www.engadget.com/ai/1x-neo-is-a-20000-home-robot-that-will-learn-chores-via-teleoperation-040252200.html">[Nicu] 1X Neo is a $20,000 home robot that will learn chores via teleoperation</a></li>
-  <li><a href="https://github.blog/news-insights/company-news/welcome-home-agents/">Agent HQ</a></li>
-  <li><a href="https://github.com/johannschopplich/toon">JSON la o parte, meet TOON</a></li>
-</ul>
-
-<h3 id="temele-ascultătorilor">Temele ascultătorilor</h3>
-<p>Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - <a href="https://cwsy.link/topics">https://cwsy.link/topics</a></p>
-
-<h3 id="stand-with-ukraine-">Stand with Ukraine 🇺🇦</h3>
-<p>Cowsay nu poate sta deoparte și noi am gătit o pagină specială - <a href="https://cwsy.link/ukraine">https://cwsy.link/ukraine</a> unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.</p>
-
-<h3 id="patreon">Patreon</h3>
-<p>Acum avem și noi <del>Onlyfans</del> <strong>Patreon</strong> Aici - <a href="https://cwsy.link/patreon">https://cwsy.link/patreon</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow158.mp3" 
-                         length="62123855" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>no</itunes:explicit>
-            <itunes:duration>1:04:42</itunes:duration>
-            <psc:chapters version="1.1" xmlns:psc="http://podlove.org/simple-chapters"><psc:chapter start="00:00:00.000" title="Intro" />
-              <psc:chapter start="00:01:27.193" title="Azure Outage" />
-              <psc:chapter start="00:05:07.078" title="Exclusive: OpenAI lays groundwork for juggernaut IPO at up to $1 trillion valuation | Reuters" />
-              <psc:chapter start="00:10:35.043" title="Finally, a definition for AGI" />
-              <psc:chapter start="00:21:54.051" title="Amazon to announce largest layoffs in company history, source says" />
-              <psc:chapter start="00:28:40.972" title="Nvidia takes $1 billion stake in Nokia" />
-              <psc:chapter start="00:35:01.130" title="[Eugeniu] Helping protect the 2025 Moldova elections" />
-              <psc:chapter start="00:56:05.929" title="Agent HQ" />
               
             </psc:chapters></item></channel>
 </rss>

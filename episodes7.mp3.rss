@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Tue, 15 Dec 2026 14:57:14 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:22:40 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,72 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#59 🍕 Extras</title>
+            <link>https://cowsay.show/2021/11/01/_59-_-extras.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_59-_-extras"/>
+            <comments>https://cowsay.show/2021/11/01/_59-_-extras.html#disqus_thread</comments>
+            <pubDate>Mon, 01 Nov 2021 00:00:00 -0700</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2021/11/01/_59-_-extras.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://arstechnica.com/information-technology/2021/10/twitch-admits-to-major-leak-exposing-source-code-creator-earnings/">Twitch e open source acum, dar nu voluntar ;)</a></li>
+  <li><a href="https://github.blog/2021-10-11-github-security-update-revoking-weakly-generated-ssh-keys/">JavaScript și cheițele rele SSH</a></li>
+  <li><a href="https://cloud.google.com/compute/docs/instances/spot#preemption">Spot VMs de la Google Cloud</a></li>
+  <li><a href="https://blog.ycombinator.com/gitlab-from-yc-to-ipo/">GitLAb IPO</a></li>
+  <li><a href="https://www.scss.tcd.ie/Doug.Leith/Android_privacy_report.pdf">Nu de mirare dar Android smartpho-anele colectează multe date</a></li>
+  <li><a href="https://michaelgummelt.medium.com/crypto-services-are-neither-decentralized-nor-trustworthy-f43c0a19a400">Ethereum nu-i atât de decentralizat cum crezi</a></li>
+  <li><a href="http://www.bennorthrop.com/Essays/2021/always-do-extra.php">Always do extra!</a></li>
+</ul>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://arstechnica.com/information-technology/2021/10/twitch-admits-to-major-leak-exposing-source-code-creator-earnings/">Twitch e open source acum, dar nu voluntar ;)</a></li>
+  <li><a href="https://github.blog/2021-10-11-github-security-update-revoking-weakly-generated-ssh-keys/">JavaScript și cheițele rele SSH</a></li>
+  <li><a href="https://cloud.google.com/compute/docs/instances/spot#preemption">Spot VMs de la Google Cloud</a></li>
+  <li><a href="https://blog.ycombinator.com/gitlab-from-yc-to-ipo/">GitLAb IPO</a></li>
+  <li><a href="https://www.scss.tcd.ie/Doug.Leith/Android_privacy_report.pdf">Nu de mirare dar Android smartpho-anele colectează multe date</a></li>
+  <li><a href="https://michaelgummelt.medium.com/crypto-services-are-neither-decentralized-nor-trustworthy-f43c0a19a400">Ethereum nu-i atât de decentralizat cum crezi</a></li>
+  <li><a href="http://www.bennorthrop.com/Essays/2021/always-do-extra.php">Always do extra!</a></li>
+</ul>
+
+<h3 id="acum-avem-și-noi-onlyfans-patreon">Acum avem și noi <del>Onlyfans</del> Patreon</h3>
+<p><a href="https://cwsy.link/patreon">Aici</a> puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.</p>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow59.mp3" 
+                         length="67292845" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>no</itunes:explicit>
+            <itunes:duration>1:04:29</itunes:duration>
+            <itunes:image href="https://cowsay.show/img/covers/default.png" />
+              <image>
+                <title></title>
+                <url>https://cowsay.show/img/covers/default.png</url>
+                <link>https://cowsay.show</link>
+              </image></item><item>
             <title>#58 🎱 Facebook</title>
             <link>https://cowsay.show/2021/11/01/_58-_-facebook.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_58-_-facebook"/>
@@ -1309,62 +1375,6 @@ It is only necessary for hosting remotely.
             <itunes:author>Cowsay Crew ©</itunes:author>
             <itunes:explicit>yes</itunes:explicit>
             <itunes:duration>00:56:30</itunes:duration>
-            <itunes:image href="https://cowsay.show/img/covers/default.png" />
-              <image>
-                <title></title>
-                <url>https://cowsay.show/img/covers/default.png</url>
-                <link>https://cowsay.show</link>
-              </image></item><item>
-            <title>#39 🔑 Parolele tale pot fi folosite în reclama noastră</title>
-            <link>https://cowsay.show/2021/03/05/_39-_-parolele-tale-pot-fi-folosite-_n-reclama-noastr_.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_39-_-parolele-tale-pot-fi-folosite-_n-reclama-noastr_"/>
-            <comments>https://cowsay.show/2021/03/05/_39-_-parolele-tale-pot-fi-folosite-_n-reclama-noastr_.html#disqus_thread</comments>
-            <pubDate>Fri, 05 Mar 2021 00:00:00 -0800</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2021/03/05/_39-_-parolele-tale-pot-fi-folosite-_n-reclama-noastr_.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://www.reddit.com/r/hackintosh/comments/hrlf8x/the_secret_diy_apple_5k_display_usbc_hdmi/">Apple 5k display cu £530</a></li>
-  <li><a href="https://www.thedrive.com/the-war-zone/39537/the-air-force-needs-to-reverse-engineer-parts-of-its-own-stealth-bomber">Ajutați oamenii să facă reverse la B2</a></li>
-  <li><a href="https://docs.github.com/en/github/site-policy/github-deceased-user-policy">Ce să faci când utilizatorul moare</a></li>
-  <li><a href="https://www.cnbc.com/2021/02/25/relativitys-reusable-terran-rocket-competitor-to-spacexs-falcon-9.html">Rachetă 3d printată va zbura</a></li>
-  <li><a href="https://reports.exodus-privacy.eu.org/en/reports/165465/">7 trackere în LastPass pe Android</a></li>
-</ul>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li><a href="https://www.reddit.com/r/hackintosh/comments/hrlf8x/the_secret_diy_apple_5k_display_usbc_hdmi/">Apple 5k display cu £530</a></li>
-  <li><a href="https://www.thedrive.com/the-war-zone/39537/the-air-force-needs-to-reverse-engineer-parts-of-its-own-stealth-bomber">Ajutați oamenii să facă reverse la B2</a></li>
-  <li><a href="https://docs.github.com/en/github/site-policy/github-deceased-user-policy">Ce să faci când utilizatorul moare</a></li>
-  <li><a href="https://www.cnbc.com/2021/02/25/relativitys-reusable-terran-rocket-competitor-to-spacexs-falcon-9.html">Rachetă 3d printată va zbura</a></li>
-  <li><a href="https://reports.exodus-privacy.eu.org/en/reports/165465/">7 trackere în LastPass pe Android</a></li>
-</ul>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow39.mp3" 
-                         length="63337885" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>yes</itunes:explicit>
-            <itunes:duration>01:04:39</itunes:duration>
             <itunes:image href="https://cowsay.show/img/covers/default.png" />
               <image>
                 <title></title>

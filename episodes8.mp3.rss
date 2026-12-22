@@ -19,7 +19,7 @@
     
     <description>Podcast Moldovenesc depsre IT, business și oameni
 </description>
-    <lastBuildDate>Tue, 15 Dec 2026 14:57:14 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:22:40 -0700</lastBuildDate>
     <language>en</language>
     <generator>Jekyll-Octopod 0.9.23</generator>
 
@@ -44,6 +44,62 @@
     
     <itunes:category text="Technology" />
     <item>
+            <title>#39 🔑 Parolele tale pot fi folosite în reclama noastră</title>
+            <link>https://cowsay.show/2021/03/05/_39-_-parolele-tale-pot-fi-folosite-_n-reclama-noastr_.html</link>
+            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_39-_-parolele-tale-pot-fi-folosite-_n-reclama-noastr_"/>
+            <comments>https://cowsay.show/2021/03/05/_39-_-parolele-tale-pot-fi-folosite-_n-reclama-noastr_.html#disqus_thread</comments>
+            <pubDate>Fri, 05 Mar 2021 00:00:00 -0800</pubDate>
+            
+            <guid isPermaLink="false">https://cowsay.show/2021/03/05/_39-_-parolele-tale-pot-fi-folosite-_n-reclama-noastr_.html</guid>
+            <description><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://www.reddit.com/r/hackintosh/comments/hrlf8x/the_secret_diy_apple_5k_display_usbc_hdmi/">Apple 5k display cu £530</a></li>
+  <li><a href="https://www.thedrive.com/the-war-zone/39537/the-air-force-needs-to-reverse-engineer-parts-of-its-own-stealth-bomber">Ajutați oamenii să facă reverse la B2</a></li>
+  <li><a href="https://docs.github.com/en/github/site-policy/github-deceased-user-policy">Ce să faci când utilizatorul moare</a></li>
+  <li><a href="https://www.cnbc.com/2021/02/25/relativitys-reusable-terran-rocket-competitor-to-spacexs-falcon-9.html">Rachetă 3d printată va zbura</a></li>
+  <li><a href="https://reports.exodus-privacy.eu.org/en/reports/165465/">7 trackere în LastPass pe Android</a></li>
+</ul>
+]]></description>
+            <content:encoded><![CDATA[<!---
+The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
+It is only necessary for hosting remotely.
+-->
+
+
+
+<h2 id="shownotes-and-links">Shownotes and Links</h2>
+
+<ul>
+  <li><a href="https://www.reddit.com/r/hackintosh/comments/hrlf8x/the_secret_diy_apple_5k_display_usbc_hdmi/">Apple 5k display cu £530</a></li>
+  <li><a href="https://www.thedrive.com/the-war-zone/39537/the-air-force-needs-to-reverse-engineer-parts-of-its-own-stealth-bomber">Ajutați oamenii să facă reverse la B2</a></li>
+  <li><a href="https://docs.github.com/en/github/site-policy/github-deceased-user-policy">Ce să faci când utilizatorul moare</a></li>
+  <li><a href="https://www.cnbc.com/2021/02/25/relativitys-reusable-terran-rocket-competitor-to-spacexs-falcon-9.html">Rachetă 3d printată va zbura</a></li>
+  <li><a href="https://reports.exodus-privacy.eu.org/en/reports/165465/">7 trackere în LastPass pe Android</a></li>
+</ul>
+]]></content:encoded>
+            <enclosure url="https://episodes.cowsay.show/cow39.mp3" 
+                         length="63337885" 
+                         type="audio/mpeg" />
+            <itunes:keywords></itunes:keywords>
+            <itunes:subtitle></itunes:subtitle>
+            <itunes:summary></itunes:summary>
+            <itunes:author>Cowsay Crew ©</itunes:author>
+            <itunes:explicit>yes</itunes:explicit>
+            <itunes:duration>01:04:39</itunes:duration>
+            <itunes:image href="https://cowsay.show/img/covers/default.png" />
+              <image>
+                <title></title>
+                <url>https://cowsay.show/img/covers/default.png</url>
+                <link>https://cowsay.show</link>
+              </image></item><item>
             <title>#38 Asta era tema lui Vanea 🔄 </title>
             <link>https://cowsay.show/2021/02/26/_38-asta-era-tema-lui-vanea-_.html</link>
             <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_38-asta-era-tema-lui-vanea-_"/>
@@ -1164,60 +1220,6 @@ It is only necessary for hosting remotely.
               <image>
                 <title></title>
                 <url>https://cowsay.show/img/covers/cov20.jpg</url>
-                <link>https://cowsay.show</link>
-              </image></item><item>
-            <title>#19 👩‍💻 Code 4 Moldova</title>
-            <link>https://cowsay.show/2020/09/11/_19-___-code-4-moldova.html</link>
-            <atom:link rel="http://podlove.org/deep-link" href="https://cowsay.show/players/_19-___-code-4-moldova"/>
-            <comments>https://cowsay.show/2020/09/11/_19-___-code-4-moldova.html#disqus_thread</comments>
-            <pubDate>Fri, 11 Sep 2020 00:00:00 -0700</pubDate>
-            
-            <guid isPermaLink="false">https://cowsay.show/2020/09/11/_19-___-code-4-moldova.html</guid>
-            <description><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li>Code4Moldova, proiecte Open Source de importanță publică - https://code4.md/</li>
-  <li>Sberbank tavo - https://twitter.com/sberbank/status/1302843162533208065</li>
-  <li>Nepărinții discriminați - https://www.nytimes.com/2020/09/05/technology/parents-time-off-backlash.html</li>
-  <li>AI care generează idei de business (0/3 după nota Cowsay ;) ) - https://ideasai.net/</li>
-</ul>
-]]></description>
-            <content:encoded><![CDATA[<!---
-The filesize block above can be deleted, if your audio files are hosted within the episodes directory.
-It is only necessary for hosting remotely.
--->
-
-
-
-<h2 id="shownotes-and-links">Shownotes and Links</h2>
-
-<ul>
-  <li>Code4Moldova, proiecte Open Source de importanță publică - https://code4.md/</li>
-  <li>Sberbank tavo - https://twitter.com/sberbank/status/1302843162533208065</li>
-  <li>Nepărinții discriminați - https://www.nytimes.com/2020/09/05/technology/parents-time-off-backlash.html</li>
-  <li>AI care generează idei de business (0/3 după nota Cowsay ;) ) - https://ideasai.net/</li>
-</ul>
-]]></content:encoded>
-            <enclosure url="https://episodes.cowsay.show/cow19.mp3" 
-                         length="52656982" 
-                         type="audio/mpeg" />
-            <itunes:keywords></itunes:keywords>
-            <itunes:subtitle></itunes:subtitle>
-            <itunes:summary></itunes:summary>
-            <itunes:author>Cowsay Crew ©</itunes:author>
-            <itunes:explicit>yes</itunes:explicit>
-            <itunes:duration>01:05:50</itunes:duration>
-            <itunes:image href="https://cowsay.show/img/covers/cov19.jpg" />
-              <image>
-                <title></title>
-                <url>https://cowsay.show/img/covers/cov19.jpg</url>
                 <link>https://cowsay.show</link>
               </image></item></channel>
 </rss>

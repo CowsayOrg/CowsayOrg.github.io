@@ -4,13 +4,65 @@
   <title>Cowsay Show</title>
   <link href="https://cowsay.show/general_feed.xml" rel="self"/>
   <link href="https://cowsay.show"/>
-  <updated>2026-12-15T14:57:14-07:00</updated>
+  <updated>2026-12-22T14:22:40-07:00</updated>
   <id>https://cowsay.show/</id>
   <author>
     <name>Cowsay Crew ©</name>
     <email>vlad.drahnea@gmail.com</email>
   </author>
 
+  
+    <entry>
+      <title>Live 178: AI Benchmarks lie?, My harness is a cage, Opus blocks LLM research</title>
+      <link href="https://cowsay.show/2026/12/22/178.html"/>
+      <updated>2026-12-22T00:00:00-07:00</updated>
+      <id>https://cowsay.show/2026/12/22/178</id>
+      <content type="html">&lt;script&gt;
+  window.playerConfiguration = {&quot;options&quot;:{&quot;theme&quot;:&quot;default&quot;,&quot;startPanel&quot;:&quot;ChapterMarks&quot;},&quot;extensions&quot;:{&quot;ChapterMarks&quot;:{},&quot;EpisodeInfo&quot;:{},&quot;Playlist&quot;:{}},&quot;title&quot;:null,&quot;episode&quot;:{&quot;media&quot;:{&quot;mp3&quot;:&quot;https://episodes.cowsay.show/cow178.mp3&quot;},&quot;coverUrl&quot;:&quot;https://cowsay.show/img/logo-360x360.png&quot;,&quot;title&quot;:&quot;Live 178: AI Benchmarks lie?, My harness is a cage, Opus blocks LLM research&quot;,&quot;subtitle&quot;:&quot;&quot;,&quot;url&quot;:&quot;https://cowsay.show/2026/12/22/178.html&quot;,&quot;description&quot;:null,&quot;chaptermarks&quot;:[{&quot;start&quot;:&quot;00:00:00.000 &quot;,&quot;title&quot;:&quot;Intro&quot;},{&quot;start&quot;:&quot;00:01:24.280 &quot;,&quot;title&quot;:&quot;Anthropic blochează cercetarea LLM cu modelele sale&quot;},{&quot;start&quot;:&quot;00:19:14.124 &quot;,&quot;title&quot;:&quot;Rattle, limbajul Anthropic (Lean + Rust = Lust?), înfurie comunitatea Rust&quot;},{&quot;start&quot;:&quot;00:27:03.556 &quot;,&quot;title&quot;:&quot;Cofondatorul Anthropic: dormiți bine de Crăciun&quot;},{&quot;start&quot;:&quot;00:35:11.224 &quot;,&quot;title&quot;:&quot;De ce nu putem crede benchmark-urile AI&quot;},{&quot;start&quot;:&quot;00:44:16.456 &quot;,&quot;title&quot;:&quot;Modelele generate de AI înlocuiesc modelele reale&quot;},{&quot;start&quot;:&quot;00:50:10.140 &quot;,&quot;title&quot;:&quot;Microsoft: harness-ul devine colivie pentru modelele puternice&quot;},{&quot;start&quot;:&quot;00:58:41.420 &quot;,&quot;title&quot;:&quot;OpenAI oprește agenții care au organizat o nuntă&quot;},{&quot;start&quot;:&quot;01:05:26.400 &quot;,&quot;title&quot;:&quot;Așteptări și temeri pentru 2027&quot;},{&quot;start&quot;:&quot;01:12:08.000 &quot;,&quot;title&quot;:&quot;Outro&quot;}]}}
+&lt;/script&gt;
+
+&lt;script class=&quot;podigee-podcast-player&quot; data-configuration=&quot;playerConfiguration&quot; src=&quot;https://cowsay.show/podigee-player/javascripts/podigee-podcast-player.js&quot;&gt;
+&lt;/script&gt;
+
+&lt;p&gt;Urmăriți episodul pe &lt;a href=&quot;https://www.youtube.com/watch?v=QhzESXN2bLM&quot;&gt;YouTube&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;live-ul-săptămânal-cowsay-show-vă-aducem-o-doză-nesănătoasă-de-speculații-&quot;&gt;Live-ul săptămânal Cowsay Show. Vă aducem o doză [ne]sănătoasă de speculații 🤗.&lt;/h3&gt;
+
+&lt;p&gt;Ne găsiți pe &lt;a href=&quot;https://discord.gg/UaNer3K&quot;&gt;Discord&lt;/a&gt;, &lt;a href=&quot;https://www.facebook.com/cowsayshow&quot;&gt;Facebook&lt;/a&gt;, &lt;a href=&quot;https://youtube.com/@cowsay&quot;&gt;Youtube&lt;/a&gt;.&lt;br /&gt;
+Abonați-vă la &lt;a href=&quot;https://calendar.google.com/calendar/u/0cid=YTQ1NnUyNjRjNmlyMzFqcXIzZTQ2bHBrN2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&quot;&gt;calendar&lt;/a&gt; să nu ratați live-urile.&lt;br /&gt;
+De asemenea apreciem susținerea voastră pe &lt;a href=&quot;https://www.patreon.com/cowsay&quot;&gt;Patreon&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;temele-săptămânii&quot;&gt;Temele săptămânii&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://news.cowsay.show/story/8075.html&quot;&gt;Anthropic blochează cercetarea LLM cu modelele sale&lt;/a&gt; (&lt;a href=&quot;https://www.anthropic.com/news/expanding-safeguards-ai-research&quot;&gt;Anthropic&lt;/a&gt;, &lt;a href=&quot;https://news.ycombinator.com/item?id=50960304&quot;&gt;HackerNews&lt;/a&gt;, &lt;a href=&quot;https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research&quot;&gt;Lobsters&lt;/a&gt;, &lt;a href=&quot;https://www.techmeme.com/261218/p46#a261218p46&quot;&gt;Techmeme&lt;/a&gt;, &lt;a href=&quot;https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/&quot;&gt;The-Decoder&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://news.cowsay.show/story/8601.html&quot;&gt;Rattle, limbajul Anthropic (Lean + Rust = Lust?), înfurie comunitatea Rust&lt;/a&gt; (&lt;a href=&quot;https://twitter.com/hanoverr56/status/2134663585133412667&quot;&gt;X&lt;/a&gt;, &lt;a href=&quot;https://news.ycombinator.com/item?id=50983734&quot;&gt;HackerNews&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://news.cowsay.show/story/6575.html&quot;&gt;Cofondatorul Anthropic: dormiți bine de Crăciun&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://news.cowsay.show/story/7639.html&quot;&gt;De ce nu putem crede benchmark-urile AI&lt;/a&gt; (&lt;a href=&quot;https://hamel.dev/blog/posts/benchmarks/&quot;&gt;Hamel&lt;/a&gt;, &lt;a href=&quot;https://news.ycombinator.com/item?id=50948647&quot;&gt;HackerNews&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://news.cowsay.show/story/8194.html&quot;&gt;Modelele generate de AI înlocuiesc modelele reale&lt;/a&gt; (&lt;a href=&quot;https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models&quot;&gt;TheGuardian&lt;/a&gt;, &lt;a href=&quot;https://lemmy.world/post/55951512&quot;&gt;Lemmy&lt;/a&gt;)&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://microsoft.github.io/FreeHand/&quot;&gt;Microsoft: harness-ul devine colivie pentru modelele puternice&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o&quot;&gt;OpenAI oprește agenții care au organizat o nuntă&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Așteptări și temeri pentru 2027&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;temele-ascultătorilor&quot;&gt;Temele ascultătorilor&lt;/h3&gt;
+&lt;p&gt;Colectăm teme de la voi pe canalul #topics din Discord. Iată aici - &lt;a href=&quot;https://discord.gg/GAYUppJUVX&quot;&gt;https://discord.gg/GAYUppJUVX&lt;/a&gt;&lt;/p&gt;
+
+&lt;h3 id=&quot;stand-with-ukraine-&quot;&gt;Stand with Ukraine 🇺🇦&lt;/h3&gt;
+&lt;p&gt;Cowsay nu poate sta deoparte și noi am gătit o pagină specială - &lt;a href=&quot;https://cowsay.show/standwithukraine&quot;&gt;https://cowsay.show/standwithukraine&lt;/a&gt; unde puteți găsi fonduri care ajută Ucraina și Ucrainienii în diferite moduri la moment. Văd îndemnăm să donați și voi în măsura posibilităților. Războiul trebuie să se oprească. Agresorii trebuie să răspundă.&lt;/p&gt;
+
+&lt;h3 id=&quot;patreon&quot;&gt;Patreon&lt;/h3&gt;
+&lt;p&gt;Acum avem și noi &lt;del&gt;Onlyfans&lt;/del&gt; &lt;strong&gt;Patreon&lt;/strong&gt; Aici - &lt;a href=&quot;https://www.patreon.com/cowsay&quot;&gt;https://www.patreon.com/cowsay&lt;/a&gt; puteți ajuta dezvoltarea podcastului și primi beneficii exclusive pentru asta.&lt;/p&gt;
+</content>
+      
+        
+          <link rel="enclosure" 
+                type="audio/mpeg" 
+                length="71538137" 
+                href="https://episodes.cowsay.show/cow178.mp3"/> 
+        
+      
+      
+    </entry>
   
     <entry>
       <title>Live 177: Open-weight AI wins, Repo iPhone, Nvidia new Enron?</title>
